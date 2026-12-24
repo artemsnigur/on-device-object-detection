@@ -1,0 +1,94 @@
+{
+  "device": "samsung SM-S901B",
+  "soc": "Samsung s5e9925",
+  "android": "16",
+  "display": "phone_only",
+  "charging": true,
+  "power_saving": true,
+  "litert": "1.4.2",
+  "mediapipe": "tasks-vision:1.1.1",
+  "models": [
+    {
+      "key": "yolo",
+      "label": "Original YOLO INT8",
+      "sha256": "0b2c00b4719bcd5d8581fa2f4ab8cfb42baecbccf9d2ee94ca1a8fc9394023d8",
+      "bytes": 3350427,
+      "input_size": 640,
+      "threads_policy": "four Interpreter threads",
+      "postprocessing": "class-aware NMS 0.45"
+    },
+    {
+      "key": "mobilenet",
+      "label": "MobileNet FP32",
+      "sha256": "42d0759a9eedb9ce8c2d0cf0af8768cbcc63796d8265029b15572767c03072dd",
+      "bytes": 13023903,
+      "input_size": 384,
+      "threads_policy": "MediaPipe managed",
+      "postprocessing": "MediaPipe SSD NMS"
+    },
+    {
+      "key": "yolo11n",
+      "label": "YOLO11n FP32",
+      "sha256": "c789292b50a83646e61cb8794d0f17983c954b3cba1a61e57821ff8690687160",
+      "bytes": 10690346,
+      "input_size": 640,
+      "threads_policy": "four Interpreter threads",
+      "postprocessing": "class-aware NMS 0.45"
+    },
+    {
+      "key": "yolo26n",
+      "label": "YOLO26n FP32",
+      "sha256": "be44a6723b963df6a461ec0a0a7e3652cb6757c25fb2a54302c59cf6ba8dab6d",
+      "bytes": 9864231,
+      "input_size": 640,
+      "threads_policy": "four Interpreter threads",
+      "postprocessing": "NMS-free"
+    },
+    {
+      "key": "mixed",
+      "label": "YOLO26n INT8 mixed",
+      "sha256": "d9439c0f90aacc64cdba8690d39b2ab1cbb1f83b5e7133ad64f41a7e205e3a51",
+      "bytes": 2987541,
+      "input_size": 640,
+      "threads_policy": "four Interpreter threads",
+      "postprocessing": "NMS-free"
+    },
+    {
+      "key": "dynamic",
+      "label": "YOLO26n dynamic INT8",
+      "sha256": "ff58045bc6b9298e13e61e47165b032f7c8c4dc082dada33277666c3019eefc8",
+      "bytes": 2820657,
+      "input_size": 640,
+      "threads_policy": "four Interpreter threads",
+      "postprocessing": "NMS-free"
+    }
+  ],
+  "protocol": {
+    "image_count": 78,
+    "object_count": 103,
+    "passes_per_model": 6,
+    "warmup_calls_per_block": 10,
+    "total_measured_calls": 2808,
+    "schedule": "even-order Williams square with base [0,1,5,2,4,3] and six cyclic increments",
+    "quality_score_floor": 0.001,
+    "quality_max_results": 100,
+    "timing_score_threshold": 0.2,
+    "fixed_iou_threshold": 0.5,
+    "timing": "SystemClock.elapsedRealtimeNanos around FrameDetector.detect(ready ARGB Bitmap) only",
+    "timing_excludes": [
+      "JPEG decode",
+      "asset reads",
+      "model load",
+      "warmup",
+      "UI",
+      "JSON",
+      "result export"
+    ],
+    "thermal_policy": {
+      "wait_status_at_least": 2,
+      "wait_battery_c_at_least": 40,
+      "resume_battery_below_c": 38
+    },
+    "ground_truth_sha256": "ba859dafe1906d6a25037adc21a96b2a75760f752c3eab7f2c32b36e197f483b"
+  }
+}

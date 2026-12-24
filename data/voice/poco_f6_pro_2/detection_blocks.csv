@@ -1,0 +1,5 @@
+block,voice_commands,seconds,frames,processing_ms_median,process_cpu_ms,thermal_before,thermal_after,power_saving
+0,off,30.001785300999998,411,68.156042,32386,0,0,False
+1,on,30.001236395,412,68.09804700000001,33495,0,0,False
+2,on,30.001851187,412,68.138802,33475,0,0,False
+3,off,30.000859103,410,68.245625,32375,0,0,False

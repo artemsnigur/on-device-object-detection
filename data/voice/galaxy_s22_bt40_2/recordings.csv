@@ -1,0 +1,1241 @@
+condition,voice,text,expected,heard,delay_s,compute_ms,audio_s
+clean,Samantha,next step,NEXT,NEXT,0.9,156.147,2.9
+white_snr10,Samantha,next step,NEXT,NEXT,0.9,148.981,2.9
+white_snr0,Samantha,next step,NEXT,NEXT,0.9,146.016,2.9
+babble_snr5,Samantha,next step,NEXT,,,147.655,2.9
+clean,Samantha,next,NEXT,NEXT,0.86,140.104,2.74
+white_snr10,Samantha,next,NEXT,NEXT,0.86,146.742,2.74
+white_snr0,Samantha,next,NEXT,,,148.987,2.74
+babble_snr5,Samantha,next,NEXT,,,148.445,2.74
+clean,Samantha,previous step,PREVIOUS,PREVIOUS,0.97,155.415,3.03
+white_snr10,Samantha,previous step,PREVIOUS,PREVIOUS,0.97,161.383,3.03
+white_snr0,Samantha,previous step,PREVIOUS,,,152.851,3.03
+babble_snr5,Samantha,previous step,PREVIOUS,,,160.718,3.03
+clean,Samantha,go back,PREVIOUS,PREVIOUS,0.89,135.532,2.71
+white_snr10,Samantha,go back,PREVIOUS,PREVIOUS,0.89,133.665,2.71
+white_snr0,Samantha,go back,PREVIOUS,,,149.617,2.71
+babble_snr5,Samantha,go back,PREVIOUS,,,142.064,2.71
+clean,Samantha,confirm step,CONFIRM,CONFIRM,0.97,151.884,3.03
+white_snr10,Samantha,confirm step,CONFIRM,CONFIRM,0.97,154.224,3.03
+white_snr0,Samantha,confirm step,CONFIRM,CONFIRM,0.97,156.401,3.03
+babble_snr5,Samantha,confirm step,CONFIRM,,,163.974,3.03
+clean,Samantha,confirm,CONFIRM,CONFIRM,1.03,148.001,2.77
+white_snr10,Samantha,confirm,CONFIRM,CONFIRM,0.83,147.283,2.77
+white_snr0,Samantha,confirm,CONFIRM,CONFIRM,1.03,145.375,2.77
+babble_snr5,Samantha,confirm,CONFIRM,CONFIRM,1.03,145.126,2.77
+clean,Samantha,take photo,PHOTO,PHOTO,0.85,155.938,2.95
+white_snr10,Samantha,take photo,PHOTO,PHOTO,0.85,156.406,2.95
+white_snr0,Samantha,take photo,PHOTO,,,159.422,2.95
+babble_snr5,Samantha,take photo,PHOTO,PHOTO,0.85,163.405,2.95
+clean,Samantha,repeat step,REPEAT,REPEAT,1.02,157.057,2.98
+white_snr10,Samantha,repeat step,REPEAT,REPEAT,1.02,154.355,2.98
+white_snr0,Samantha,repeat step,REPEAT,REPEAT,0.62,155.188,2.98
+babble_snr5,Samantha,repeat step,REPEAT,,,162.544,2.98
+clean,Samantha,repeat,REPEAT,REPEAT,0.91,141.575,2.69
+white_snr10,Samantha,repeat,REPEAT,REPEAT,0.91,140.212,2.69
+white_snr0,Samantha,repeat,REPEAT,REPEAT,0.91,140.389,2.69
+babble_snr5,Samantha,repeat,REPEAT,REPEAT,0.91,145.611,2.69
+clean,Samantha,validation on,VALIDATION_ON,VALIDATION_ON,0.81,163.071,3.19
+white_snr10,Samantha,validation on,VALIDATION_ON,VALIDATION_ON,0.81,164.161,3.19
+white_snr0,Samantha,validation on,VALIDATION_ON,VALIDATION_ON,0.81,166.681,3.19
+babble_snr5,Samantha,validation on,VALIDATION_ON,,,168.752,3.19
+clean,Samantha,validation off,VALIDATION_OFF,VALIDATION_OFF,0.88,155.134,3.12
+white_snr10,Samantha,validation off,VALIDATION_OFF,VALIDATION_OFF,0.88,154.301,3.12
+white_snr0,Samantha,validation off,VALIDATION_OFF,VALIDATION_ON,,156.024,3.12
+babble_snr5,Samantha,validation off,VALIDATION_OFF,VALIDATION_ON,,160.001,3.12
+clean,Samantha,filter on,FILTER_ON,FILTER_ON,0.85,151.709,2.95
+white_snr10,Samantha,filter on,FILTER_ON,FILTER_ON,0.85,145.56,2.95
+white_snr0,Samantha,filter on,FILTER_ON,FILTER_ON,0.85,150.787,2.95
+babble_snr5,Samantha,filter on,FILTER_ON,,,156.797,2.95
+clean,Samantha,filter off,FILTER_OFF,FILTER_OFF,0.89,153.944,2.91
+white_snr10,Samantha,filter off,FILTER_OFF,FILTER_OFF,0.89,157.36,2.91
+white_snr0,Samantha,filter off,FILTER_OFF,,,168.313,2.91
+babble_snr5,Samantha,filter off,FILTER_OFF,,,162.533,2.91
+clean,Samantha,the next train is late,,,,170.365,3.33
+white_snr10,Samantha,the next train is late,,,,171.482,3.33
+white_snr0,Samantha,the next train is late,,,,199.85,3.33
+babble_snr5,Samantha,the next train is late,,,,201.31,3.33
+clean,Samantha,please confirm the order with the depot,,,,262.873,4.12
+white_snr10,Samantha,please confirm the order with the depot,,,,270.536,4.12
+white_snr0,Samantha,please confirm the order with the depot,,CONFIRM,,265.025,4.12
+babble_snr5,Samantha,please confirm the order with the depot,,,,259.503,4.12
+clean,Samantha,can you repeat that please,,,,227.411,3.6
+white_snr10,Samantha,can you repeat that please,,,,237.82,3.6
+white_snr0,Samantha,can you repeat that please,,CONFIRM,,219.179,3.6
+babble_snr5,Samantha,can you repeat that please,,,,230.681,3.6
+clean,Samantha,we will take a photo later,,,,222.937,3.61
+white_snr10,Samantha,we will take a photo later,,,,217.599,3.61
+white_snr0,Samantha,we will take a photo later,,,,194.536,3.61
+babble_snr5,Samantha,we will take a photo later,,,,193.464,3.61
+clean,Samantha,go back to the workshop after lunch,,,,240.382,4.22
+white_snr10,Samantha,go back to the workshop after lunch,,,,258.405,4.22
+white_snr0,Samantha,go back to the workshop after lunch,,PREVIOUS,,306.161,4.22
+babble_snr5,Samantha,go back to the workshop after lunch,,,,237.178,4.22
+clean,Samantha,the filter is clean,,,,220.123,3.3
+white_snr10,Samantha,the filter is clean,,,,200.794,3.3
+white_snr0,Samantha,the filter is clean,,,,233.065,3.3
+babble_snr5,Samantha,the filter is clean,,,,215.522,3.3
+clean,Samantha,turn the validation off later,,,,224.967,3.78
+white_snr10,Samantha,turn the validation off later,,,,206.223,3.78
+white_snr0,Samantha,turn the validation off later,,VALIDATION_OFF,,200.174,3.78
+babble_snr5,Samantha,turn the validation off later,,,,227.835,3.78
+clean,Samantha,next week we change the brushes,,,,251.268,3.98
+white_snr10,Samantha,next week we change the brushes,,,,257.838,3.98
+white_snr0,Samantha,next week we change the brushes,,REPEAT,,288.835,3.98
+babble_snr5,Samantha,next week we change the brushes,,,,243.5,3.98
+clean,Samantha,check the pantograph brushes,,,,236.78,3.77
+white_snr10,Samantha,check the pantograph brushes,,,,240.911,3.77
+white_snr0,Samantha,check the pantograph brushes,,,,251.671,3.77
+babble_snr5,Samantha,check the pantograph brushes,,,,234.224,3.77
+clean,Samantha,the ground connector looks fine,,,,237.576,3.8
+white_snr10,Samantha,the ground connector looks fine,,,,234.779,3.8
+white_snr0,Samantha,the ground connector looks fine,,,,240.308,3.8
+babble_snr5,Samantha,the ground connector looks fine,,,,216.479,3.8
+clean,Samantha,step on the ladder carefully,,,,222.492,3.76
+white_snr10,Samantha,step on the ladder carefully,,,,233.678,3.76
+white_snr0,Samantha,step on the ladder carefully,,,,238.588,3.76
+babble_snr5,Samantha,step on the ladder carefully,,,,216.717,3.76
+clean,Samantha,is the power off,,,,180.966,3.1
+white_snr10,Samantha,is the power off,,,,178.08,3.1
+white_snr0,Samantha,is the power off,,,,190.894,3.1
+babble_snr5,Samantha,is the power off,,,,181.014,3.1
+clean,Samantha,the previous inspection was yesterday,,,,246.989,4.23
+white_snr10,Samantha,the previous inspection was yesterday,,,,251.644,4.23
+white_snr0,Samantha,the previous inspection was yesterday,,,,255.708,4.23
+babble_snr5,Samantha,the previous inspection was yesterday,,,,247.254,4.23
+clean,Samantha,hello how are you,,,,180.163,3.08
+white_snr10,Samantha,hello how are you,,,,186.184,3.08
+white_snr0,Samantha,hello how are you,,,,189.604,3.08
+babble_snr5,Samantha,hello how are you,,,,180.407,3.08
+clean,Samantha,I think it is on the left,,,,209.291,3.41
+white_snr10,Samantha,I think it is on the left,,,,220.559,3.41
+white_snr0,Samantha,I think it is on the left,,,,231.925,3.41
+babble_snr5,Samantha,I think it is on the left,,,,200.282,3.41
+clean,Samantha,nest,,NEXT,,146.349,2.64
+white_snr10,Samantha,nest,,NEXT,,149.346,2.64
+white_snr0,Samantha,nest,,,,157.69,2.64
+babble_snr5,Samantha,nest,,,,151.371,2.64
+clean,Samantha,repair,,,,163.019,2.7
+white_snr10,Samantha,repair,,,,168.115,2.7
+white_snr0,Samantha,repair,,,,167.759,2.7
+babble_snr5,Samantha,repair,,,,159.662,2.7
+clean,Samantha,photo,,,,148.936,2.63
+white_snr10,Samantha,photo,,,,148.956,2.63
+white_snr0,Samantha,photo,,,,164.716,2.63
+babble_snr5,Samantha,photo,,,,167.427,2.63
+clean,Reed (English (US)),next step,NEXT,NEXT,0.98,173.552,3.02
+white_snr10,Reed (English (US)),next step,NEXT,NEXT,0.78,173.704,3.02
+white_snr0,Reed (English (US)),next step,NEXT,NEXT,0.78,175.64,3.02
+babble_snr5,Reed (English (US)),next step,NEXT,,,179.079,3.02
+clean,Reed (English (US)),next,NEXT,NEXT,0.88,159.609,2.72
+white_snr10,Reed (English (US)),next,NEXT,NEXT,0.88,158.778,2.72
+white_snr0,Reed (English (US)),next,NEXT,NEXT,0.88,158.502,2.72
+babble_snr5,Reed (English (US)),next,NEXT,,,162.005,2.72
+clean,Reed (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,185.952,3.15
+white_snr10,Reed (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,183.334,3.15
+white_snr0,Reed (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,184.511,3.15
+babble_snr5,Reed (English (US)),previous step,PREVIOUS,,,190.141,3.15
+clean,Reed (English (US)),go back,PREVIOUS,PREVIOUS,0.91,162.078,2.89
+white_snr10,Reed (English (US)),go back,PREVIOUS,PREVIOUS,0.91,163.882,2.89
+white_snr0,Reed (English (US)),go back,PREVIOUS,PREVIOUS,0.71,161.377,2.89
+babble_snr5,Reed (English (US)),go back,PREVIOUS,,,168.742,2.89
+clean,Reed (English (US)),confirm step,CONFIRM,CONFIRM,0.93,185.182,3.27
+white_snr10,Reed (English (US)),confirm step,CONFIRM,CONFIRM,0.73,186.496,3.27
+white_snr0,Reed (English (US)),confirm step,CONFIRM,CONFIRM,0.73,188.326,3.27
+babble_snr5,Reed (English (US)),confirm step,CONFIRM,CONFIRM,0.73,196.179,3.27
+clean,Reed (English (US)),confirm,CONFIRM,CONFIRM,0.9,170.66,2.9
+white_snr10,Reed (English (US)),confirm,CONFIRM,CONFIRM,0.9,150.817,2.9
+white_snr0,Reed (English (US)),confirm,CONFIRM,,,165.364,2.9
+babble_snr5,Reed (English (US)),confirm,CONFIRM,,,180.78,2.9
+clean,Reed (English (US)),take photo,PHOTO,PHOTO,0.82,174.608,2.98
+white_snr10,Reed (English (US)),take photo,PHOTO,PHOTO,1.02,172.191,2.98
+white_snr0,Reed (English (US)),take photo,PHOTO,PHOTO,0.82,173.993,2.98
+babble_snr5,Reed (English (US)),take photo,PHOTO,,,176.514,2.98
+clean,Reed (English (US)),repeat step,REPEAT,REPEAT,0.95,173.103,3.05
+white_snr10,Reed (English (US)),repeat step,REPEAT,REPEAT,0.75,175.042,3.05
+white_snr0,Reed (English (US)),repeat step,REPEAT,REPEAT,0.75,177.937,3.05
+babble_snr5,Reed (English (US)),repeat step,REPEAT,REPEAT,0.75,185.895,3.05
+clean,Reed (English (US)),repeat,REPEAT,REPEAT,1.06,164.882,2.74
+white_snr10,Reed (English (US)),repeat,REPEAT,REPEAT,0.86,159.393,2.74
+white_snr0,Reed (English (US)),repeat,REPEAT,REPEAT,0.86,143.626,2.74
+babble_snr5,Reed (English (US)),repeat,REPEAT,,,147.507,2.74
+clean,Reed (English (US)),validation on,VALIDATION_ON,VALIDATION_ON,0.77,158.088,3.23
+white_snr10,Reed (English (US)),validation on,VALIDATION_ON,VALIDATION_ON,0.77,172.185,3.23
+white_snr0,Reed (English (US)),validation on,VALIDATION_ON,VALIDATION_OFF,,177.766,3.23
+babble_snr5,Reed (English (US)),validation on,VALIDATION_ON,VALIDATION_ON,0.77,179.582,3.23
+clean,Reed (English (US)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.84,181.046,3.16
+white_snr10,Reed (English (US)),validation off,VALIDATION_OFF,VALIDATION_OFF,1.04,182.547,3.16
+white_snr0,Reed (English (US)),validation off,VALIDATION_OFF,,,185.871,3.16
+babble_snr5,Reed (English (US)),validation off,VALIDATION_OFF,,,185.163,3.16
+clean,Reed (English (US)),filter on,FILTER_ON,FILTER_ON,0.95,175.656,3.05
+white_snr10,Reed (English (US)),filter on,FILTER_ON,FILTER_ON,0.75,174.946,3.05
+white_snr0,Reed (English (US)),filter on,FILTER_ON,FILTER_OFF,,178.832,3.05
+babble_snr5,Reed (English (US)),filter on,FILTER_ON,,,184.751,3.05
+clean,Reed (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,163.118,2.86
+white_snr10,Reed (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,161.262,2.86
+white_snr0,Reed (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,167.131,2.86
+babble_snr5,Reed (English (US)),filter off,FILTER_OFF,,,163.281,2.86
+clean,Reed (English (US)),the next train is late,,,,208.758,3.56
+white_snr10,Reed (English (US)),the next train is late,,,,210.804,3.56
+white_snr0,Reed (English (US)),the next train is late,,NEXT,,210.95,3.56
+babble_snr5,Reed (English (US)),the next train is late,,,,202.702,3.56
+clean,Reed (English (US)),please confirm the order with the depot,,,,263.254,4.42
+white_snr10,Reed (English (US)),please confirm the order with the depot,,,,265.699,4.42
+white_snr0,Reed (English (US)),please confirm the order with the depot,,REPEAT,,266.329,4.42
+babble_snr5,Reed (English (US)),please confirm the order with the depot,,,,258.611,4.42
+clean,Reed (English (US)),can you repeat that please,,,,213.704,3.65
+white_snr10,Reed (English (US)),can you repeat that please,,,,215.154,3.65
+white_snr0,Reed (English (US)),can you repeat that please,,REPEAT,,211.415,3.65
+babble_snr5,Reed (English (US)),can you repeat that please,,,,220.071,3.65
+clean,Reed (English (US)),we will take a photo later,,,,214.397,3.77
+white_snr10,Reed (English (US)),we will take a photo later,,,,213.61,3.77
+white_snr0,Reed (English (US)),we will take a photo later,,PHOTO,,214.642,3.77
+babble_snr5,Reed (English (US)),we will take a photo later,,,,224.321,3.77
+clean,Reed (English (US)),go back to the workshop after lunch,,,,255.969,4.4
+white_snr10,Reed (English (US)),go back to the workshop after lunch,,,,254.673,4.4
+white_snr0,Reed (English (US)),go back to the workshop after lunch,,PREVIOUS,,266.822,4.4
+babble_snr5,Reed (English (US)),go back to the workshop after lunch,,,,260.875,4.4
+clean,Reed (English (US)),the filter is clean,,,,199.129,3.41
+white_snr10,Reed (English (US)),the filter is clean,,,,200.311,3.41
+white_snr0,Reed (English (US)),the filter is clean,,,,199.645,3.41
+babble_snr5,Reed (English (US)),the filter is clean,,,,202.389,3.41
+clean,Reed (English (US)),turn the validation off later,,,,233.849,4.05
+white_snr10,Reed (English (US)),turn the validation off later,,,,233.874,4.05
+white_snr0,Reed (English (US)),turn the validation off later,,VALIDATION_OFF,,232.932,4.05
+babble_snr5,Reed (English (US)),turn the validation off later,,,,234.097,4.05
+clean,Reed (English (US)),next week we change the brushes,,,,245.547,4.15
+white_snr10,Reed (English (US)),next week we change the brushes,,,,241.458,4.15
+white_snr0,Reed (English (US)),next week we change the brushes,,NEXT,,243.028,4.15
+babble_snr5,Reed (English (US)),next week we change the brushes,,,,249.762,4.15
+clean,Reed (English (US)),check the pantograph brushes,,,,232.005,3.98
+white_snr10,Reed (English (US)),check the pantograph brushes,,,,237.726,3.98
+white_snr0,Reed (English (US)),check the pantograph brushes,,NEXT,,239.539,3.98
+babble_snr5,Reed (English (US)),check the pantograph brushes,,,,228.996,3.98
+clean,Reed (English (US)),the ground connector looks fine,,,,257.297,4.14
+white_snr10,Reed (English (US)),the ground connector looks fine,,,,241.267,4.14
+white_snr0,Reed (English (US)),the ground connector looks fine,,NEXT,,239.359,4.14
+babble_snr5,Reed (English (US)),the ground connector looks fine,,,,240.125,4.14
+clean,Reed (English (US)),step on the ladder carefully,,,,230.341,3.9
+white_snr10,Reed (English (US)),step on the ladder carefully,,,,235.588,3.9
+white_snr0,Reed (English (US)),step on the ladder carefully,,,,250.907,3.9
+babble_snr5,Reed (English (US)),step on the ladder carefully,,,,234.016,3.9
+clean,Reed (English (US)),is the power off,,,,186.444,3.07
+white_snr10,Reed (English (US)),is the power off,,,,177.697,3.07
+white_snr0,Reed (English (US)),is the power off,,,,192.635,3.07
+babble_snr5,Reed (English (US)),is the power off,,,,177.301,3.07
+clean,Reed (English (US)),the previous inspection was yesterday,,,,260.427,4.48
+white_snr10,Reed (English (US)),the previous inspection was yesterday,,,,256.876,4.48
+white_snr0,Reed (English (US)),the previous inspection was yesterday,,REPEAT,,274.383,4.48
+babble_snr5,Reed (English (US)),the previous inspection was yesterday,,,,275.924,4.48
+clean,Reed (English (US)),hello how are you,,,,190.38,3.21
+white_snr10,Reed (English (US)),hello how are you,,,,200.755,3.21
+white_snr0,Reed (English (US)),hello how are you,,,,210.082,3.21
+babble_snr5,Reed (English (US)),hello how are you,,,,185.378,3.21
+clean,Reed (English (US)),I think it is on the left,,,,222.515,3.66
+white_snr10,Reed (English (US)),I think it is on the left,,,,227.676,3.66
+white_snr0,Reed (English (US)),I think it is on the left,,,,232.662,3.66
+babble_snr5,Reed (English (US)),I think it is on the left,,,,214.704,3.66
+clean,Reed (English (US)),nest,,NEXT,,160.571,2.69
+white_snr10,Reed (English (US)),nest,,NEXT,,160.213,2.69
+white_snr0,Reed (English (US)),nest,,,,167.981,2.69
+babble_snr5,Reed (English (US)),nest,,,,167.939,2.69
+clean,Reed (English (US)),repair,,,,169.76,2.73
+white_snr10,Reed (English (US)),repair,,,,162.392,2.73
+white_snr0,Reed (English (US)),repair,,,,171.605,2.73
+babble_snr5,Reed (English (US)),repair,,,,162.778,2.73
+clean,Reed (English (US)),photo,,,,157.294,2.68
+white_snr10,Reed (English (US)),photo,,,,157.913,2.68
+white_snr0,Reed (English (US)),photo,,,,158.537,2.68
+babble_snr5,Reed (English (US)),photo,,,,161.634,2.68
+clean,Eddy (English (US)),next step,NEXT,NEXT,0.98,175.212,3.02
+white_snr10,Eddy (English (US)),next step,NEXT,NEXT,0.78,172.722,3.02
+white_snr0,Eddy (English (US)),next step,NEXT,NEXT,0.78,178.492,3.02
+babble_snr5,Eddy (English (US)),next step,NEXT,,,178.516,3.02
+clean,Eddy (English (US)),next,NEXT,NEXT,0.88,160.503,2.72
+white_snr10,Eddy (English (US)),next,NEXT,NEXT,0.88,163.772,2.72
+white_snr0,Eddy (English (US)),next,NEXT,NEXT,,169.01,2.72
+babble_snr5,Eddy (English (US)),next,NEXT,,,173.647,2.72
+clean,Eddy (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,187.362,3.15
+white_snr10,Eddy (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,185.121,3.15
+white_snr0,Eddy (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,191.453,3.15
+babble_snr5,Eddy (English (US)),previous step,PREVIOUS,PREVIOUS,0.85,197.983,3.15
+clean,Eddy (English (US)),go back,PREVIOUS,PREVIOUS,0.91,164.439,2.89
+white_snr10,Eddy (English (US)),go back,PREVIOUS,PREVIOUS,0.91,152.181,2.89
+white_snr0,Eddy (English (US)),go back,PREVIOUS,PREVIOUS,0.71,159.561,2.89
+babble_snr5,Eddy (English (US)),go back,PREVIOUS,,,170.496,2.89
+clean,Eddy (English (US)),confirm step,CONFIRM,CONFIRM,0.93,187.733,3.27
+white_snr10,Eddy (English (US)),confirm step,CONFIRM,CONFIRM,0.73,187.84,3.27
+white_snr0,Eddy (English (US)),confirm step,CONFIRM,CONFIRM,0.73,187.592,3.27
+babble_snr5,Eddy (English (US)),confirm step,CONFIRM,CONFIRM,0.73,192.401,3.27
+clean,Eddy (English (US)),confirm,CONFIRM,CONFIRM,0.9,161.925,2.9
+white_snr10,Eddy (English (US)),confirm,CONFIRM,CONFIRM,0.9,161.736,2.9
+white_snr0,Eddy (English (US)),confirm,CONFIRM,,,179.716,2.9
+babble_snr5,Eddy (English (US)),confirm,CONFIRM,,,167.798,2.9
+clean,Eddy (English (US)),take photo,PHOTO,PHOTO,0.82,173.06,2.98
+white_snr10,Eddy (English (US)),take photo,PHOTO,PHOTO,0.82,172.589,2.98
+white_snr0,Eddy (English (US)),take photo,PHOTO,PHOTO,0.82,172.316,2.98
+babble_snr5,Eddy (English (US)),take photo,PHOTO,,,179.992,2.98
+clean,Eddy (English (US)),repeat step,REPEAT,REPEAT,0.95,175.783,3.05
+white_snr10,Eddy (English (US)),repeat step,REPEAT,REPEAT,0.75,173.681,3.05
+white_snr0,Eddy (English (US)),repeat step,REPEAT,REPEAT,0.75,176.051,3.05
+babble_snr5,Eddy (English (US)),repeat step,REPEAT,NEXT,,180.787,3.05
+clean,Eddy (English (US)),repeat,REPEAT,REPEAT,1.06,166.084,2.74
+white_snr10,Eddy (English (US)),repeat,REPEAT,REPEAT,0.86,158.95,2.74
+white_snr0,Eddy (English (US)),repeat,REPEAT,REPEAT,0.86,156.432,2.74
+babble_snr5,Eddy (English (US)),repeat,REPEAT,,,165.857,2.74
+clean,Eddy (English (US)),validation on,VALIDATION_ON,VALIDATION_ON,0.77,186.195,3.23
+white_snr10,Eddy (English (US)),validation on,VALIDATION_ON,VALIDATION_ON,0.77,188.144,3.23
+white_snr0,Eddy (English (US)),validation on,VALIDATION_ON,VALIDATION_OFF,,186.953,3.23
+babble_snr5,Eddy (English (US)),validation on,VALIDATION_ON,,,197.108,3.23
+clean,Eddy (English (US)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.84,182.336,3.16
+white_snr10,Eddy (English (US)),validation off,VALIDATION_OFF,VALIDATION_OFF,1.04,185.158,3.16
+white_snr0,Eddy (English (US)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.84,185.853,3.16
+babble_snr5,Eddy (English (US)),validation off,VALIDATION_OFF,,,195.304,3.16
+clean,Eddy (English (US)),filter on,FILTER_ON,FILTER_ON,0.95,175.144,3.05
+white_snr10,Eddy (English (US)),filter on,FILTER_ON,FILTER_ON,0.95,155.574,3.05
+white_snr0,Eddy (English (US)),filter on,FILTER_ON,FILTER_ON,0.75,157.336,3.05
+babble_snr5,Eddy (English (US)),filter on,FILTER_ON,,,161.813,3.05
+clean,Eddy (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,153.88,2.86
+white_snr10,Eddy (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,154.329,2.86
+white_snr0,Eddy (English (US)),filter off,FILTER_OFF,FILTER_OFF,0.94,157.036,2.86
+babble_snr5,Eddy (English (US)),filter off,FILTER_OFF,,,158.458,2.86
+clean,Eddy (English (US)),the next train is late,,,,200.752,3.56
+white_snr10,Eddy (English (US)),the next train is late,,,,193.809,3.56
+white_snr0,Eddy (English (US)),the next train is late,,NEXT,,210.103,3.56
+babble_snr5,Eddy (English (US)),the next train is late,,,,200.002,3.56
+clean,Eddy (English (US)),please confirm the order with the depot,,,,241.11,4.42
+white_snr10,Eddy (English (US)),please confirm the order with the depot,,,,259.067,4.42
+white_snr0,Eddy (English (US)),please confirm the order with the depot,,,,300.592,4.42
+babble_snr5,Eddy (English (US)),please confirm the order with the depot,,,,265.147,4.42
+clean,Eddy (English (US)),can you repeat that please,,,,215.7,3.65
+white_snr10,Eddy (English (US)),can you repeat that please,,,,211.294,3.65
+white_snr0,Eddy (English (US)),can you repeat that please,,REPEAT,,213.808,3.65
+babble_snr5,Eddy (English (US)),can you repeat that please,,,,221.695,3.65
+clean,Eddy (English (US)),we will take a photo later,,,,214.077,3.77
+white_snr10,Eddy (English (US)),we will take a photo later,,,,215.973,3.77
+white_snr0,Eddy (English (US)),we will take a photo later,,PHOTO,,214.726,3.77
+babble_snr5,Eddy (English (US)),we will take a photo later,,,,221.41,3.77
+clean,Eddy (English (US)),go back to the workshop after lunch,,,,258.954,4.4
+white_snr10,Eddy (English (US)),go back to the workshop after lunch,,,,255.627,4.4
+white_snr0,Eddy (English (US)),go back to the workshop after lunch,,PREVIOUS,,267.271,4.4
+babble_snr5,Eddy (English (US)),go back to the workshop after lunch,,,,265.795,4.4
+clean,Eddy (English (US)),the filter is clean,,,,197.974,3.41
+white_snr10,Eddy (English (US)),the filter is clean,,,,201.627,3.41
+white_snr0,Eddy (English (US)),the filter is clean,,,,199.669,3.41
+babble_snr5,Eddy (English (US)),the filter is clean,,,,204.439,3.41
+clean,Eddy (English (US)),turn the validation off later,,,,228.903,4.04
+white_snr10,Eddy (English (US)),turn the validation off later,,,,230.141,4.04
+white_snr0,Eddy (English (US)),turn the validation off later,,,,256.132,4.04
+babble_snr5,Eddy (English (US)),turn the validation off later,,,,228.282,4.04
+clean,Eddy (English (US)),next week we change the brushes,,,,244.248,4.15
+white_snr10,Eddy (English (US)),next week we change the brushes,,,,255.008,4.15
+white_snr0,Eddy (English (US)),next week we change the brushes,,NEXT,,254.185,4.15
+babble_snr5,Eddy (English (US)),next week we change the brushes,,,,245.372,4.15
+clean,Eddy (English (US)),check the pantograph brushes,,,,230.308,3.98
+white_snr10,Eddy (English (US)),check the pantograph brushes,,,,240.863,3.98
+white_snr0,Eddy (English (US)),check the pantograph brushes,,NEXT,,242.366,3.98
+babble_snr5,Eddy (English (US)),check the pantograph brushes,,,,233.579,3.98
+clean,Eddy (English (US)),the ground connector looks fine,,,,256.061,4.15
+white_snr10,Eddy (English (US)),the ground connector looks fine,,,,268.552,4.15
+white_snr0,Eddy (English (US)),the ground connector looks fine,,,,253.582,4.15
+babble_snr5,Eddy (English (US)),the ground connector looks fine,,,,240.333,4.15
+clean,Eddy (English (US)),step on the ladder carefully,,,,231.629,3.91
+white_snr10,Eddy (English (US)),step on the ladder carefully,,,,238.377,3.91
+white_snr0,Eddy (English (US)),step on the ladder carefully,,,,259.241,3.91
+babble_snr5,Eddy (English (US)),step on the ladder carefully,,,,230.078,3.91
+clean,Eddy (English (US)),is the power off,,,,184.137,3.07
+white_snr10,Eddy (English (US)),is the power off,,,,178.172,3.07
+white_snr0,Eddy (English (US)),is the power off,,,,199.537,3.07
+babble_snr5,Eddy (English (US)),is the power off,,,,179.661,3.07
+clean,Eddy (English (US)),the previous inspection was yesterday,,,,261.628,4.47
+white_snr10,Eddy (English (US)),the previous inspection was yesterday,,,,256.703,4.47
+white_snr0,Eddy (English (US)),the previous inspection was yesterday,,,,258.01,4.47
+babble_snr5,Eddy (English (US)),the previous inspection was yesterday,,,,255.782,4.47
+clean,Eddy (English (US)),hello how are you,,,,190.085,3.21
+white_snr10,Eddy (English (US)),hello how are you,,,,201.414,3.21
+white_snr0,Eddy (English (US)),hello how are you,,,,207.657,3.21
+babble_snr5,Eddy (English (US)),hello how are you,,,,187.98,3.21
+clean,Eddy (English (US)),I think it is on the left,,,,220.424,3.66
+white_snr10,Eddy (English (US)),I think it is on the left,,,,229.883,3.66
+white_snr0,Eddy (English (US)),I think it is on the left,,,,236.36,3.66
+babble_snr5,Eddy (English (US)),I think it is on the left,,,,215.481,3.66
+clean,Eddy (English (US)),nest,,NEXT,,159.823,2.69
+white_snr10,Eddy (English (US)),nest,,NEXT,,158.415,2.69
+white_snr0,Eddy (English (US)),nest,,NEXT,,158.884,2.69
+babble_snr5,Eddy (English (US)),nest,,,,180.757,2.69
+clean,Eddy (English (US)),repair,,,,166.572,2.73
+white_snr10,Eddy (English (US)),repair,,,,165.069,2.73
+white_snr0,Eddy (English (US)),repair,,CONFIRM,,160.206,2.73
+babble_snr5,Eddy (English (US)),repair,,,,170.524,2.73
+clean,Eddy (English (US)),photo,,,,160.431,2.67
+white_snr10,Eddy (English (US)),photo,,,,160.083,2.67
+white_snr0,Eddy (English (US)),photo,,,,156.47,2.67
+babble_snr5,Eddy (English (US)),photo,,,,167.889,2.67
+clean,Daniel,next step,NEXT,NEXT,0.84,173.132,2.96
+white_snr10,Daniel,next step,NEXT,NEXT,1.04,175.623,2.96
+white_snr0,Daniel,next step,NEXT,NEXT,0.24,173.756,2.96
+babble_snr5,Daniel,next step,NEXT,,,184.445,2.96
+clean,Daniel,next,NEXT,NEXT,0.99,176.613,2.81
+white_snr10,Daniel,next,NEXT,NEXT,0.79,174.231,2.81
+white_snr0,Daniel,next,NEXT,NEXT,,184.072,2.81
+babble_snr5,Daniel,next,NEXT,,,194.667,2.81
+clean,Daniel,previous step,PREVIOUS,PREVIOUS,0.99,183.931,3.01
+white_snr10,Daniel,previous step,PREVIOUS,PREVIOUS,0.99,184.511,3.01
+white_snr0,Daniel,previous step,PREVIOUS,PREVIOUS,0.79,182.212,3.01
+babble_snr5,Daniel,previous step,PREVIOUS,,,162.258,3.01
+clean,Daniel,go back,PREVIOUS,PREVIOUS,0.94,150.67,2.86
+white_snr10,Daniel,go back,PREVIOUS,PREVIOUS,0.74,159.689,2.86
+white_snr0,Daniel,go back,PREVIOUS,PREVIOUS,0.74,170.207,2.86
+babble_snr5,Daniel,go back,PREVIOUS,,,184.127,2.86
+clean,Daniel,confirm step,CONFIRM,CONFIRM,0.92,186.531,3.08
+white_snr10,Daniel,confirm step,CONFIRM,CONFIRM,0.92,187.636,3.08
+white_snr0,Daniel,confirm step,CONFIRM,CONFIRM,0.52,187.355,3.08
+babble_snr5,Daniel,confirm step,CONFIRM,,,193.603,3.08
+clean,Daniel,confirm,CONFIRM,CONFIRM,0.92,175.843,2.88
+white_snr10,Daniel,confirm,CONFIRM,CONFIRM,0.72,173.569,2.88
+white_snr0,Daniel,confirm,CONFIRM,CONFIRM,0.72,172.255,2.88
+babble_snr5,Daniel,confirm,CONFIRM,CONFIRM,0.72,176.935,2.88
+clean,Daniel,take photo,PHOTO,PHOTO,0.96,188.097,3.04
+white_snr10,Daniel,take photo,PHOTO,PHOTO,0.96,183.516,3.04
+white_snr0,Daniel,take photo,PHOTO,PHOTO,0.76,192.584,3.04
+babble_snr5,Daniel,take photo,PHOTO,,,193.99,3.04
+clean,Daniel,repeat step,REPEAT,REPEAT,0.84,186.148,2.96
+white_snr10,Daniel,repeat step,REPEAT,REPEAT,0.84,186.497,2.96
+white_snr0,Daniel,repeat step,REPEAT,REPEAT,0.84,184.055,2.96
+babble_snr5,Daniel,repeat step,REPEAT,,,193.256,2.96
+clean,Daniel,repeat,REPEAT,REPEAT,0.87,170.127,2.73
+white_snr10,Daniel,repeat,REPEAT,REPEAT,0.87,169.441,2.73
+white_snr0,Daniel,repeat,REPEAT,REPEAT,0.87,170.867,2.73
+babble_snr5,Daniel,repeat,REPEAT,REPEAT,0.47,172.279,2.73
+clean,Daniel,validation on,VALIDATION_ON,VALIDATION_ON,0.79,198.666,3.21
+white_snr10,Daniel,validation on,VALIDATION_ON,VALIDATION_OFF,,199.305,3.21
+white_snr0,Daniel,validation on,VALIDATION_ON,VALIDATION_OFF,,204.695,3.21
+babble_snr5,Daniel,validation on,VALIDATION_ON,,,206.879,3.21
+clean,Daniel,validation off,VALIDATION_OFF,VALIDATION_OFF,0.76,195.743,3.24
+white_snr10,Daniel,validation off,VALIDATION_OFF,VALIDATION_OFF,0.76,185.358,3.24
+white_snr0,Daniel,validation off,VALIDATION_OFF,VALIDATION_OFF,0.76,196.627,3.24
+babble_snr5,Daniel,validation off,VALIDATION_OFF,VALIDATION_ON,,206.238,3.24
+clean,Daniel,filter on,FILTER_ON,FILTER_ON,0.9,173.582,2.9
+white_snr10,Daniel,filter on,FILTER_ON,FILTER_ON,0.7,172.779,2.9
+white_snr0,Daniel,filter on,FILTER_ON,FILTER_OFF,,175.598,2.9
+babble_snr5,Daniel,filter on,FILTER_ON,,,181.584,2.9
+clean,Daniel,filter off,FILTER_OFF,FILTER_OFF,0.89,186.34,2.91
+white_snr10,Daniel,filter off,FILTER_OFF,FILTER_OFF,0.89,185.094,2.91
+white_snr0,Daniel,filter off,FILTER_OFF,FILTER_ON,,183.134,2.91
+babble_snr5,Daniel,filter off,FILTER_OFF,,,193.285,2.91
+clean,Daniel,the next train is late,,,,222.281,3.53
+white_snr10,Daniel,the next train is late,,,,218.354,3.53
+white_snr0,Daniel,the next train is late,,NEXT,,216.182,3.53
+babble_snr5,Daniel,the next train is late,,,,219.575,3.53
+clean,Daniel,please confirm the order with the depot,,,,267.953,4.13
+white_snr10,Daniel,please confirm the order with the depot,,,,256.671,4.13
+white_snr0,Daniel,please confirm the order with the depot,,CONFIRM,,264.311,4.13
+babble_snr5,Daniel,please confirm the order with the depot,,,,260.216,4.13
+clean,Daniel,can you repeat that please,,,,227.059,3.62
+white_snr10,Daniel,can you repeat that please,,,,239.321,3.62
+white_snr0,Daniel,can you repeat that please,,,,217.862,3.62
+babble_snr5,Daniel,can you repeat that please,,,,234.542,3.62
+clean,Daniel,we will take a photo later,,,,230.423,3.79
+white_snr10,Daniel,we will take a photo later,,,,232.956,3.79
+white_snr0,Daniel,we will take a photo later,,,,230.207,3.79
+babble_snr5,Daniel,we will take a photo later,,,,239.431,3.79
+clean,Daniel,go back to the workshop after lunch,,,,280.391,4.5
+white_snr10,Daniel,go back to the workshop after lunch,,,,280.49,4.5
+white_snr0,Daniel,go back to the workshop after lunch,,PREVIOUS|FILTER_OFF,,273.992,4.5
+babble_snr5,Daniel,go back to the workshop after lunch,,,,279.836,4.5
+clean,Daniel,the filter is clean,,,,213.987,3.44
+white_snr10,Daniel,the filter is clean,,,,213.259,3.44
+white_snr0,Daniel,the filter is clean,,,,213.776,3.44
+babble_snr5,Daniel,the filter is clean,,,,229.85,3.44
+clean,Daniel,turn the validation off later,,,,241.365,3.87
+white_snr10,Daniel,turn the validation off later,,,,244.243,3.87
+white_snr0,Daniel,turn the validation off later,,VALIDATION_OFF,,239.321,3.87
+babble_snr5,Daniel,turn the validation off later,,,,242.626,3.87
+clean,Daniel,next week we change the brushes,,,,263.134,4.26
+white_snr10,Daniel,next week we change the brushes,,,,272.217,4.26
+white_snr0,Daniel,next week we change the brushes,,,,269.522,4.26
+babble_snr5,Daniel,next week we change the brushes,,,,269.936,4.26
+clean,Daniel,check the pantograph brushes,,,,249.669,4.08
+white_snr10,Daniel,check the pantograph brushes,,,,261.678,4.08
+white_snr0,Daniel,check the pantograph brushes,,,,271.345,4.08
+babble_snr5,Daniel,check the pantograph brushes,,,,257.374,4.08
+clean,Daniel,the ground connector looks fine,,,,251.777,4.03
+white_snr10,Daniel,the ground connector looks fine,,,,263.618,4.03
+white_snr0,Daniel,the ground connector looks fine,,,,255.59,4.03
+babble_snr5,Daniel,the ground connector looks fine,,,,256.727,4.03
+clean,Daniel,step on the ladder carefully,,,,236.964,3.71
+white_snr10,Daniel,step on the ladder carefully,,,,257.219,3.71
+white_snr0,Daniel,step on the ladder carefully,,,,253.922,3.71
+babble_snr5,Daniel,step on the ladder carefully,,,,235.163,3.71
+clean,Daniel,is the power off,,,,198.598,3.23
+white_snr10,Daniel,is the power off,,,,216.896,3.23
+white_snr0,Daniel,is the power off,,,,217.575,3.23
+babble_snr5,Daniel,is the power off,,,,211.478,3.23
+clean,Daniel,the previous inspection was yesterday,,,,280.835,4.37
+white_snr10,Daniel,the previous inspection was yesterday,,,,283.353,4.37
+white_snr0,Daniel,the previous inspection was yesterday,,,,265.661,4.37
+babble_snr5,Daniel,the previous inspection was yesterday,,,,277.565,4.37
+clean,Daniel,hello how are you,,,,204.073,3.27
+white_snr10,Daniel,hello how are you,,,,215.849,3.27
+white_snr0,Daniel,hello how are you,,FILTER_ON,,228.844,3.27
+babble_snr5,Daniel,hello how are you,,,,208.215,3.27
+clean,Daniel,I think it is on the left,,,,226.299,3.59
+white_snr10,Daniel,I think it is on the left,,,,238.225,3.59
+white_snr0,Daniel,I think it is on the left,,,,246.009,3.59
+babble_snr5,Daniel,I think it is on the left,,,,226.717,3.59
+clean,Daniel,nest,,NEXT,,170.697,2.69
+white_snr10,Daniel,nest,,NEXT,,168.654,2.69
+white_snr0,Daniel,nest,,NEXT,,178.353,2.69
+babble_snr5,Daniel,nest,,,,174.722,2.69
+clean,Daniel,repair,,,,182.181,2.75
+white_snr10,Daniel,repair,,REPEAT,,169.357,2.75
+white_snr0,Daniel,repair,,,,183.073,2.75
+babble_snr5,Daniel,repair,,,,176.311,2.75
+clean,Daniel,photo,,,,171.734,2.69
+white_snr10,Daniel,photo,,,,171.344,2.69
+white_snr0,Daniel,photo,,,,184.134,2.69
+babble_snr5,Daniel,photo,,,,177.14,2.69
+clean,Flo (English (UK)),next step,NEXT,NEXT,0.82,188.243,2.98
+white_snr10,Flo (English (UK)),next step,NEXT,NEXT,0.22,189.937,2.98
+white_snr0,Flo (English (UK)),next step,NEXT,,,203.023,2.98
+babble_snr5,Flo (English (UK)),next step,NEXT,,,191.27,2.98
+clean,Flo (English (UK)),next,NEXT,NEXT,0.91,170.52,2.69
+white_snr10,Flo (English (UK)),next,NEXT,NEXT,0.51,169.555,2.69
+white_snr0,Flo (English (UK)),next,NEXT,,,179.124,2.69
+babble_snr5,Flo (English (UK)),next,NEXT,,,182.423,2.69
+clean,Flo (English (UK)),previous step,PREVIOUS,PREVIOUS,0.89,177.925,3.11
+white_snr10,Flo (English (UK)),previous step,PREVIOUS,PREVIOUS,0.89,189.482,3.11
+white_snr0,Flo (English (UK)),previous step,PREVIOUS,,,205.021,3.11
+babble_snr5,Flo (English (UK)),previous step,PREVIOUS,,,196.118,3.11
+clean,Flo (English (UK)),go back,PREVIOUS,PREVIOUS,0.99,177.814,2.81
+white_snr10,Flo (English (UK)),go back,PREVIOUS,PREVIOUS,0.99,187.961,2.81
+white_snr0,Flo (English (UK)),go back,PREVIOUS,,,179.735,2.81
+babble_snr5,Flo (English (UK)),go back,PREVIOUS,,,159.811,2.81
+clean,Flo (English (UK)),confirm step,CONFIRM,CONFIRM,0.96,168.754,3.24
+white_snr10,Flo (English (UK)),confirm step,CONFIRM,CONFIRM,0.56,170.409,3.24
+white_snr0,Flo (English (UK)),confirm step,CONFIRM,CONFIRM,0.56,172.084,3.24
+babble_snr5,Flo (English (UK)),confirm step,CONFIRM,,,185.744,3.24
+clean,Flo (English (UK)),confirm,CONFIRM,CONFIRM,0.9,151.358,2.9
+white_snr10,Flo (English (UK)),confirm,CONFIRM,CONFIRM,0.9,160.927,2.9
+white_snr0,Flo (English (UK)),confirm,CONFIRM,,,190.68,2.9
+babble_snr5,Flo (English (UK)),confirm,CONFIRM,,,179.605,2.9
+clean,Flo (English (UK)),take photo,PHOTO,PHOTO,0.94,191.079,3.06
+white_snr10,Flo (English (UK)),take photo,PHOTO,PHOTO,0.94,190.816,3.06
+white_snr0,Flo (English (UK)),take photo,PHOTO,CONFIRM,,186.945,3.06
+babble_snr5,Flo (English (UK)),take photo,PHOTO,,,191.082,3.06
+clean,Flo (English (UK)),repeat step,REPEAT,REPEAT,0.99,187.342,3.01
+white_snr10,Flo (English (UK)),repeat step,REPEAT,REPEAT,0.79,188.203,3.01
+white_snr0,Flo (English (UK)),repeat step,REPEAT,,,196.704,3.01
+babble_snr5,Flo (English (UK)),repeat step,REPEAT,,,189.247,3.01
+clean,Flo (English (UK)),repeat,REPEAT,REPEAT,0.89,172.27,2.71
+white_snr10,Flo (English (UK)),repeat,REPEAT,REPEAT,0.89,171.515,2.71
+white_snr0,Flo (English (UK)),repeat,REPEAT,,,182.204,2.71
+babble_snr5,Flo (English (UK)),repeat,REPEAT,,,174.521,2.71
+clean,Flo (English (UK)),validation on,VALIDATION_ON,VALIDATION_ON,0.8,199.484,3.2
+white_snr10,Flo (English (UK)),validation on,VALIDATION_ON,VALIDATION_ON,0.8,201.361,3.2
+white_snr0,Flo (English (UK)),validation on,VALIDATION_ON,,,211.93,3.2
+babble_snr5,Flo (English (UK)),validation on,VALIDATION_ON,,,208.104,3.2
+clean,Flo (English (UK)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.87,187.44,3.13
+white_snr10,Flo (English (UK)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.87,192.297,3.13
+white_snr0,Flo (English (UK)),validation off,VALIDATION_OFF,,,198.195,3.13
+babble_snr5,Flo (English (UK)),validation off,VALIDATION_OFF,,,202.631,3.13
+clean,Flo (English (UK)),filter on,FILTER_ON,FILTER_ON,0.91,178.834,2.89
+white_snr10,Flo (English (UK)),filter on,FILTER_ON,FILTER_ON,0.91,177.63,2.89
+white_snr0,Flo (English (UK)),filter on,FILTER_ON,,,189.262,2.89
+babble_snr5,Flo (English (UK)),filter on,FILTER_ON,,,183.157,2.89
+clean,Flo (English (UK)),filter off,FILTER_OFF,FILTER_OFF,1.08,176.222,2.72
+white_snr10,Flo (English (UK)),filter off,FILTER_OFF,FILTER_OFF,1.08,174.553,2.72
+white_snr0,Flo (English (UK)),filter off,FILTER_OFF,,,189.966,2.72
+babble_snr5,Flo (English (UK)),filter off,FILTER_OFF,,,164.984,2.72
+clean,Flo (English (UK)),the next train is late,,,,210.666,3.52
+white_snr10,Flo (English (UK)),the next train is late,,NEXT,,219.335,3.52
+white_snr0,Flo (English (UK)),the next train is late,,,,247.059,3.52
+babble_snr5,Flo (English (UK)),the next train is late,,,,223.909,3.52
+clean,Flo (English (UK)),please confirm the order with the depot,,,,270.799,4.36
+white_snr10,Flo (English (UK)),please confirm the order with the depot,,CONFIRM|PHOTO,,268.263,4.36
+white_snr0,Flo (English (UK)),please confirm the order with the depot,,,,301.905,4.36
+babble_snr5,Flo (English (UK)),please confirm the order with the depot,,,,283.306,4.36
+clean,Flo (English (UK)),can you repeat that please,,,,180.193,3.68
+white_snr10,Flo (English (UK)),can you repeat that please,,,,183.871,3.68
+white_snr0,Flo (English (UK)),can you repeat that please,,,,229.883,3.68
+babble_snr5,Flo (English (UK)),can you repeat that please,,,,207.299,3.68
+clean,Flo (English (UK)),we will take a photo later,,,,209.993,3.9
+white_snr10,Flo (English (UK)),we will take a photo later,,,,211.667,3.9
+white_snr0,Flo (English (UK)),we will take a photo later,,CONFIRM,,231.419,3.9
+babble_snr5,Flo (English (UK)),we will take a photo later,,,,243.311,3.9
+clean,Flo (English (UK)),go back to the workshop after lunch,,,,279.769,4.36
+white_snr10,Flo (English (UK)),go back to the workshop after lunch,,,,296.163,4.36
+white_snr0,Flo (English (UK)),go back to the workshop after lunch,,,,326.283,4.36
+babble_snr5,Flo (English (UK)),go back to the workshop after lunch,,,,285.371,4.36
+clean,Flo (English (UK)),the filter is clean,,,,215.456,3.47
+white_snr10,Flo (English (UK)),the filter is clean,,,,220.863,3.47
+white_snr0,Flo (English (UK)),the filter is clean,,,,245.24,3.47
+babble_snr5,Flo (English (UK)),the filter is clean,,,,223.995,3.47
+clean,Flo (English (UK)),turn the validation off later,,,,241.933,4.09
+white_snr10,Flo (English (UK)),turn the validation off later,,,,259.86,4.09
+white_snr0,Flo (English (UK)),turn the validation off later,,,,275.339,4.09
+babble_snr5,Flo (English (UK)),turn the validation off later,,,,274.685,4.09
+clean,Flo (English (UK)),next week we change the brushes,,NEXT,,264.072,4.14
+white_snr10,Flo (English (UK)),next week we change the brushes,,,,286.755,4.14
+white_snr0,Flo (English (UK)),next week we change the brushes,,,,290.386,4.14
+babble_snr5,Flo (English (UK)),next week we change the brushes,,,,278.828,4.14
+clean,Flo (English (UK)),check the pantograph brushes,,,,254.118,3.99
+white_snr10,Flo (English (UK)),check the pantograph brushes,,,,273.27,3.99
+white_snr0,Flo (English (UK)),check the pantograph brushes,,,,276.248,3.99
+babble_snr5,Flo (English (UK)),check the pantograph brushes,,,,287.512,3.99
+clean,Flo (English (UK)),the ground connector looks fine,,,,266.531,4.12
+white_snr10,Flo (English (UK)),the ground connector looks fine,,,,274.664,4.12
+white_snr0,Flo (English (UK)),the ground connector looks fine,,,,309.426,4.12
+babble_snr5,Flo (English (UK)),the ground connector looks fine,,,,293.849,4.12
+clean,Flo (English (UK)),step on the ladder carefully,,,,255.342,3.89
+white_snr10,Flo (English (UK)),step on the ladder carefully,,,,246.589,3.89
+white_snr0,Flo (English (UK)),step on the ladder carefully,,,,240.659,3.89
+babble_snr5,Flo (English (UK)),step on the ladder carefully,,,,250.328,3.89
+clean,Flo (English (UK)),is the power off,,,,192.655,3.02
+white_snr10,Flo (English (UK)),is the power off,,,,177.068,3.02
+white_snr0,Flo (English (UK)),is the power off,,,,199.393,3.02
+babble_snr5,Flo (English (UK)),is the power off,,,,192.054,3.02
+clean,Flo (English (UK)),the previous inspection was yesterday,,,,282.066,4.44
+white_snr10,Flo (English (UK)),the previous inspection was yesterday,,,,287.955,4.44
+white_snr0,Flo (English (UK)),the previous inspection was yesterday,,,,313.937,4.44
+babble_snr5,Flo (English (UK)),the previous inspection was yesterday,,,,278.942,4.44
+clean,Flo (English (UK)),hello how are you,,,,216.062,3.19
+white_snr10,Flo (English (UK)),hello how are you,,FILTER_ON,,203.033,3.19
+white_snr0,Flo (English (UK)),hello how are you,,,,224.645,3.19
+babble_snr5,Flo (English (UK)),hello how are you,,,,192.222,3.19
+clean,Flo (English (UK)),I think it is on the left,,,,238.265,3.68
+white_snr10,Flo (English (UK)),I think it is on the left,,NEXT,,231.398,3.68
+white_snr0,Flo (English (UK)),I think it is on the left,,,,254.046,3.68
+babble_snr5,Flo (English (UK)),I think it is on the left,,,,226.925,3.68
+clean,Flo (English (UK)),nest,,NEXT,,140.089,2.66
+white_snr10,Flo (English (UK)),nest,,NEXT,,137.42,2.66
+white_snr0,Flo (English (UK)),nest,,,,155.121,2.66
+babble_snr5,Flo (English (UK)),nest,,,,156.518,2.66
+clean,Flo (English (UK)),repair,,REPEAT,,161.681,2.66
+white_snr10,Flo (English (UK)),repair,,,,166.549,2.66
+white_snr0,Flo (English (UK)),repair,,,,168.283,2.66
+babble_snr5,Flo (English (UK)),repair,,,,168.789,2.66
+clean,Flo (English (UK)),photo,,,,161.404,2.65
+white_snr10,Flo (English (UK)),photo,,,,161.243,2.65
+white_snr0,Flo (English (UK)),photo,,CONFIRM,,156.596,2.65
+babble_snr5,Flo (English (UK)),photo,,,,159.383,2.65
+clean,Shelley (English (UK)),next step,NEXT,NEXT,0.82,187.538,2.98
+white_snr10,Shelley (English (UK)),next step,NEXT,NEXT,0.22,184.048,2.98
+white_snr0,Shelley (English (UK)),next step,NEXT,,,203.509,2.98
+babble_snr5,Shelley (English (UK)),next step,NEXT,,,191.698,2.98
+clean,Shelley (English (UK)),next,NEXT,NEXT,0.91,168.648,2.69
+white_snr10,Shelley (English (UK)),next,NEXT,NEXT,0.91,170.959,2.69
+white_snr0,Shelley (English (UK)),next,NEXT,,,179.426,2.69
+babble_snr5,Shelley (English (UK)),next,NEXT,,,184.176,2.69
+clean,Shelley (English (UK)),previous step,PREVIOUS,PREVIOUS,0.89,187.546,3.11
+white_snr10,Shelley (English (UK)),previous step,PREVIOUS,PREVIOUS,0.89,188.051,3.11
+white_snr0,Shelley (English (UK)),previous step,PREVIOUS,,,199.436,3.11
+babble_snr5,Shelley (English (UK)),previous step,PREVIOUS,,,200.843,3.11
+clean,Shelley (English (UK)),go back,PREVIOUS,PREVIOUS,1.0,177.905,2.8
+white_snr10,Shelley (English (UK)),go back,PREVIOUS,CONFIRM,,172.516,2.8
+white_snr0,Shelley (English (UK)),go back,PREVIOUS,,,184.741,2.8
+babble_snr5,Shelley (English (UK)),go back,PREVIOUS,,,174.682,2.8
+clean,Shelley (English (UK)),confirm step,CONFIRM,CONFIRM,0.96,187.66,3.24
+white_snr10,Shelley (English (UK)),confirm step,CONFIRM,CONFIRM,0.76,189.018,3.24
+white_snr0,Shelley (English (UK)),confirm step,CONFIRM,,,224.488,3.24
+babble_snr5,Shelley (English (UK)),confirm step,CONFIRM,,,179.252,3.24
+clean,Shelley (English (UK)),confirm,CONFIRM,CONFIRM,0.9,153.257,2.9
+white_snr10,Shelley (English (UK)),confirm,CONFIRM,CONFIRM,0.9,157.502,2.9
+white_snr0,Shelley (English (UK)),confirm,CONFIRM,,,183.358,2.9
+babble_snr5,Shelley (English (UK)),confirm,CONFIRM,,,187.275,2.9
+clean,Shelley (English (UK)),take photo,PHOTO,PHOTO,0.94,184.582,3.06
+white_snr10,Shelley (English (UK)),take photo,PHOTO,PHOTO,0.94,190.091,3.06
+white_snr0,Shelley (English (UK)),take photo,PHOTO,CONFIRM,,186.945,3.06
+babble_snr5,Shelley (English (UK)),take photo,PHOTO,,,195.889,3.06
+clean,Shelley (English (UK)),repeat step,REPEAT,REPEAT,0.99,186.07,3.01
+white_snr10,Shelley (English (UK)),repeat step,REPEAT,REPEAT,0.79,187.878,3.01
+white_snr0,Shelley (English (UK)),repeat step,REPEAT,,,196.808,3.01
+babble_snr5,Shelley (English (UK)),repeat step,REPEAT,,,189.157,3.01
+clean,Shelley (English (UK)),repeat,REPEAT,REPEAT,0.89,168.887,2.71
+white_snr10,Shelley (English (UK)),repeat,REPEAT,REPEAT,0.89,169.976,2.71
+white_snr0,Shelley (English (UK)),repeat,REPEAT,,,183.455,2.71
+babble_snr5,Shelley (English (UK)),repeat,REPEAT,,,177.202,2.71
+clean,Shelley (English (UK)),validation on,VALIDATION_ON,VALIDATION_ON,0.79,197.0,3.21
+white_snr10,Shelley (English (UK)),validation on,VALIDATION_ON,VALIDATION_ON,0.79,200.148,3.21
+white_snr0,Shelley (English (UK)),validation on,VALIDATION_ON,,,210.316,3.21
+babble_snr5,Shelley (English (UK)),validation on,VALIDATION_ON,,,204.445,3.21
+clean,Shelley (English (UK)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.87,189.252,3.13
+white_snr10,Shelley (English (UK)),validation off,VALIDATION_OFF,VALIDATION_OFF,0.87,194.206,3.13
+white_snr0,Shelley (English (UK)),validation off,VALIDATION_OFF,,,207.527,3.13
+babble_snr5,Shelley (English (UK)),validation off,VALIDATION_OFF,,,198.844,3.13
+clean,Shelley (English (UK)),filter on,FILTER_ON,FILTER_ON,0.91,174.15,2.89
+white_snr10,Shelley (English (UK)),filter on,FILTER_ON,FILTER_ON,0.91,179.42,2.89
+white_snr0,Shelley (English (UK)),filter on,FILTER_ON,,,189.238,2.89
+babble_snr5,Shelley (English (UK)),filter on,FILTER_ON,,,180.494,2.89
+clean,Shelley (English (UK)),filter off,FILTER_OFF,FILTER_OFF,1.08,172.017,2.72
+white_snr10,Shelley (English (UK)),filter off,FILTER_OFF,FILTER_OFF,1.08,174.702,2.72
+white_snr0,Shelley (English (UK)),filter off,FILTER_OFF,,,180.856,2.72
+babble_snr5,Shelley (English (UK)),filter off,FILTER_OFF,,,176.092,2.72
+clean,Shelley (English (UK)),the next train is late,,,,218.889,3.52
+white_snr10,Shelley (English (UK)),the next train is late,,NEXT,,207.744,3.52
+white_snr0,Shelley (English (UK)),the next train is late,,,,243.746,3.52
+babble_snr5,Shelley (English (UK)),the next train is late,,,,215.756,3.52
+clean,Shelley (English (UK)),please confirm the order with the depot,,,,287.165,4.36
+white_snr10,Shelley (English (UK)),please confirm the order with the depot,,CONFIRM|PHOTO,,272.759,4.36
+white_snr0,Shelley (English (UK)),please confirm the order with the depot,,,,297.847,4.36
+babble_snr5,Shelley (English (UK)),please confirm the order with the depot,,,,292.998,4.36
+clean,Shelley (English (UK)),can you repeat that please,,,,230.685,3.68
+white_snr10,Shelley (English (UK)),can you repeat that please,,,,259.527,3.68
+white_snr0,Shelley (English (UK)),can you repeat that please,,,,261.707,3.68
+babble_snr5,Shelley (English (UK)),can you repeat that please,,,,236.185,3.68
+clean,Shelley (English (UK)),we will take a photo later,,,,267.022,3.91
+white_snr10,Shelley (English (UK)),we will take a photo later,,,,241.998,3.91
+white_snr0,Shelley (English (UK)),we will take a photo later,,,,275.442,3.91
+babble_snr5,Shelley (English (UK)),we will take a photo later,,,,250.265,3.91
+clean,Shelley (English (UK)),go back to the workshop after lunch,,,,274.476,4.38
+white_snr10,Shelley (English (UK)),go back to the workshop after lunch,,PREVIOUS,,285.405,4.38
+white_snr0,Shelley (English (UK)),go back to the workshop after lunch,,,,344.227,4.38
+babble_snr5,Shelley (English (UK)),go back to the workshop after lunch,,,,301.748,4.38
+clean,Shelley (English (UK)),the filter is clean,,,,225.184,3.47
+white_snr10,Shelley (English (UK)),the filter is clean,,FILTER_ON,,215.542,3.47
+white_snr0,Shelley (English (UK)),the filter is clean,,,,249.908,3.47
+babble_snr5,Shelley (English (UK)),the filter is clean,,,,220.595,3.47
+clean,Shelley (English (UK)),turn the validation off later,,,,244.273,4.09
+white_snr10,Shelley (English (UK)),turn the validation off later,,,,243.885,4.09
+white_snr0,Shelley (English (UK)),turn the validation off later,,,,284.913,4.09
+babble_snr5,Shelley (English (UK)),turn the validation off later,,,,262.181,4.09
+clean,Shelley (English (UK)),next week we change the brushes,,,,266.061,4.14
+white_snr10,Shelley (English (UK)),next week we change the brushes,,NEXT,,252.962,4.14
+white_snr0,Shelley (English (UK)),next week we change the brushes,,CONFIRM,,269.076,4.14
+babble_snr5,Shelley (English (UK)),next week we change the brushes,,,,287.87,4.14
+clean,Shelley (English (UK)),check the pantograph brushes,,,,248.895,3.99
+white_snr10,Shelley (English (UK)),check the pantograph brushes,,,,282.819,3.99
+white_snr0,Shelley (English (UK)),check the pantograph brushes,,,,272.132,3.99
+babble_snr5,Shelley (English (UK)),check the pantograph brushes,,,,273.203,3.99
+clean,Shelley (English (UK)),the ground connector looks fine,,,,252.918,4.12
+white_snr10,Shelley (English (UK)),the ground connector looks fine,,,,264.757,4.12
+white_snr0,Shelley (English (UK)),the ground connector looks fine,,CONFIRM,,331.34,4.12
+babble_snr5,Shelley (English (UK)),the ground connector looks fine,,,,301.552,4.12
+clean,Shelley (English (UK)),step on the ladder carefully,,,,253.688,3.89
+white_snr10,Shelley (English (UK)),step on the ladder carefully,,,,247.393,3.89
+white_snr0,Shelley (English (UK)),step on the ladder carefully,,,,262.443,3.89
+babble_snr5,Shelley (English (UK)),step on the ladder carefully,,,,245.916,3.89
+clean,Shelley (English (UK)),is the power off,,,,186.758,3.02
+white_snr10,Shelley (English (UK)),is the power off,,,,188.316,3.02
+white_snr0,Shelley (English (UK)),is the power off,,,,202.375,3.02
+babble_snr5,Shelley (English (UK)),is the power off,,,,189.35,3.02
+clean,Shelley (English (UK)),the previous inspection was yesterday,,,,278.027,4.45
+white_snr10,Shelley (English (UK)),the previous inspection was yesterday,,,,338.405,4.45
+white_snr0,Shelley (English (UK)),the previous inspection was yesterday,,,,326.506,4.45
+babble_snr5,Shelley (English (UK)),the previous inspection was yesterday,,,,318.383,4.45
+clean,Shelley (English (UK)),hello how are you,,,,205.89,3.2
+white_snr10,Shelley (English (UK)),hello how are you,,,,223.972,3.2
+white_snr0,Shelley (English (UK)),hello how are you,,,,229.529,3.2
+babble_snr5,Shelley (English (UK)),hello how are you,,,,203.514,3.2
+clean,Shelley (English (UK)),I think it is on the left,,,,249.964,3.68
+white_snr10,Shelley (English (UK)),I think it is on the left,,NEXT,,228.346,3.68
+white_snr0,Shelley (English (UK)),I think it is on the left,,,,257.312,3.68
+babble_snr5,Shelley (English (UK)),I think it is on the left,,,,239.54,3.68
+clean,Shelley (English (UK)),nest,,NEXT,,158.842,2.66
+white_snr10,Shelley (English (UK)),nest,,NEXT,,157.846,2.66
+white_snr0,Shelley (English (UK)),nest,,,,165.866,2.66
+babble_snr5,Shelley (English (UK)),nest,,,,163.208,2.66
+clean,Shelley (English (UK)),repair,,REPEAT,,168.599,2.67
+white_snr10,Shelley (English (UK)),repair,,CONFIRM,,176.58,2.67
+white_snr0,Shelley (English (UK)),repair,,,,181.014,2.67
+babble_snr5,Shelley (English (UK)),repair,,,,171.472,2.67
+clean,Shelley (English (UK)),photo,,,,159.693,2.65
+white_snr10,Shelley (English (UK)),photo,,,,155.119,2.65
+white_snr0,Shelley (English (UK)),photo,,CONFIRM,,160.561,2.65
+babble_snr5,Shelley (English (UK)),photo,,,,163.286,2.65
+clean,Karen,next step,NEXT,NEXT,0.85,184.88,2.95
+white_snr10,Karen,next step,NEXT,NEXT,0.85,185.438,2.95
+white_snr0,Karen,next step,NEXT,,,206.731,2.95
+babble_snr5,Karen,next step,NEXT,,,193.855,2.95
+clean,Karen,next,NEXT,NEXT,1.04,174.724,2.76
+white_snr10,Karen,next,NEXT,NEXT,0.84,171.555,2.76
+white_snr0,Karen,next,NEXT,,,179.37,2.76
+babble_snr5,Karen,next,NEXT,,,173.128,2.76
+clean,Karen,previous step,PREVIOUS,PREVIOUS,0.96,186.79,3.04
+white_snr10,Karen,previous step,PREVIOUS,PREVIOUS,0.96,185.373,3.04
+white_snr0,Karen,previous step,PREVIOUS,,,196.936,3.04
+babble_snr5,Karen,previous step,PREVIOUS,,,196.363,3.04
+clean,Karen,go back,PREVIOUS,PREVIOUS,0.87,170.235,2.73
+white_snr10,Karen,go back,PREVIOUS,PREVIOUS,1.07,174.445,2.73
+white_snr0,Karen,go back,PREVIOUS,,,189.426,2.73
+babble_snr5,Karen,go back,PREVIOUS,,,173.045,2.73
+clean,Karen,confirm step,CONFIRM,CONFIRM,0.94,188.384,3.06
+white_snr10,Karen,confirm step,CONFIRM,CONFIRM,0.94,186.215,3.06
+white_snr0,Karen,confirm step,CONFIRM,CONFIRM,,205.685,3.06
+babble_snr5,Karen,confirm step,CONFIRM,,,195.582,3.06
+clean,Karen,confirm,CONFIRM,CONFIRM,0.94,171.914,2.86
+white_snr10,Karen,confirm,CONFIRM,CONFIRM,0.94,175.491,2.86
+white_snr0,Karen,confirm,CONFIRM,CONFIRM,0.94,180.336,2.86
+babble_snr5,Karen,confirm,CONFIRM,,,160.585,2.86
+clean,Karen,take photo,PHOTO,PHOTO,0.98,160.349,3.02
+white_snr10,Karen,take photo,PHOTO,PHOTO,0.78,158.561,3.02
+white_snr0,Karen,take photo,PHOTO,,,155.227,3.02
+babble_snr5,Karen,take photo,PHOTO,,,160.186,3.02
+clean,Karen,repeat step,REPEAT,REPEAT,0.99,153.061,3.01
+white_snr10,Karen,repeat step,REPEAT,REPEAT,0.99,154.96,3.01
+white_snr0,Karen,repeat step,REPEAT,,,170.52,3.01
+babble_snr5,Karen,repeat step,REPEAT,,,161.769,3.01
+clean,Karen,repeat,REPEAT,REPEAT,1.02,148.669,2.78
+white_snr10,Karen,repeat,REPEAT,REPEAT,1.02,142.499,2.78
+white_snr0,Karen,repeat,REPEAT,REPEAT,,159.442,2.78
+babble_snr5,Karen,repeat,REPEAT,,,147.641,2.78
+clean,Karen,validation on,VALIDATION_ON,VALIDATION_ON,0.78,164.351,3.22
+white_snr10,Karen,validation on,VALIDATION_ON,VALIDATION_ON,0.78,172.45,3.22
+white_snr0,Karen,validation on,VALIDATION_ON,,,199.048,3.22
+babble_snr5,Karen,validation on,VALIDATION_ON,,,197.376,3.22
+clean,Karen,validation off,VALIDATION_OFF,VALIDATION_OFF,0.92,186.546,3.28
+white_snr10,Karen,validation off,VALIDATION_OFF,VALIDATION_OFF,0.72,189.653,3.28
+white_snr0,Karen,validation off,VALIDATION_OFF,,,218.892,3.28
+babble_snr5,Karen,validation off,VALIDATION_OFF,,,206.095,3.28
+clean,Karen,filter on,FILTER_ON,FILTER_ON,0.85,184.7,2.95
+white_snr10,Karen,filter on,FILTER_ON,FILTER_ON,0.85,184.809,2.95
+white_snr0,Karen,filter on,FILTER_ON,,,199.923,2.95
+babble_snr5,Karen,filter on,FILTER_ON,FILTER_ON,0.85,191.301,2.95
+clean,Karen,filter off,FILTER_OFF,FILTER_OFF,0.8,187.025,3
+white_snr10,Karen,filter off,FILTER_OFF,FILTER_OFF,0.8,187.23,3
+white_snr0,Karen,filter off,FILTER_OFF,FILTER_ON,,193.827,3
+babble_snr5,Karen,filter off,FILTER_OFF,,,185.654,3
+clean,Karen,the next train is late,,,,207.763,3.55
+white_snr10,Karen,the next train is late,,,,199.455,3.55
+white_snr0,Karen,the next train is late,,,,222.746,3.55
+babble_snr5,Karen,the next train is late,,,,207.702,3.55
+clean,Karen,please confirm the order with the depot,,,,254.321,4.15
+white_snr10,Karen,please confirm the order with the depot,,,,286.258,4.15
+white_snr0,Karen,please confirm the order with the depot,,CONFIRM,,291.203,4.15
+babble_snr5,Karen,please confirm the order with the depot,,,,268.111,4.15
+clean,Karen,can you repeat that please,,,,219.254,3.53
+white_snr10,Karen,can you repeat that please,,REPEAT,,218.843,3.53
+white_snr0,Karen,can you repeat that please,,,,238.244,3.53
+babble_snr5,Karen,can you repeat that please,,,,225.244,3.53
+clean,Karen,we will take a photo later,,,,229.712,3.67
+white_snr10,Karen,we will take a photo later,,,,228.048,3.67
+white_snr0,Karen,we will take a photo later,,,,231.626,3.67
+babble_snr5,Karen,we will take a photo later,,VALIDATION_ON,,235.031,3.67
+clean,Karen,go back to the workshop after lunch,,,,266.584,4.23
+white_snr10,Karen,go back to the workshop after lunch,,,,257.914,4.23
+white_snr0,Karen,go back to the workshop after lunch,,,,328.09,4.23
+babble_snr5,Karen,go back to the workshop after lunch,,,,256.205,4.23
+clean,Karen,the filter is clean,,,,213.557,3.39
+white_snr10,Karen,the filter is clean,,,,213.704,3.39
+white_snr0,Karen,the filter is clean,,,,236.628,3.39
+babble_snr5,Karen,the filter is clean,,,,224.104,3.39
+clean,Karen,turn the validation off later,,,,240.49,3.89
+white_snr10,Karen,turn the validation off later,,,,229.173,3.89
+white_snr0,Karen,turn the validation off later,,VALIDATION_OFF,,243.039,3.89
+babble_snr5,Karen,turn the validation off later,,,,237.653,3.89
+clean,Karen,next week we change the brushes,,,,249.154,4.09
+white_snr10,Karen,next week we change the brushes,,,,259.018,4.09
+white_snr0,Karen,next week we change the brushes,,,,286.628,4.09
+babble_snr5,Karen,next week we change the brushes,,,,255.298,4.09
+clean,Karen,check the pantograph brushes,,,,230.675,3.93
+white_snr10,Karen,check the pantograph brushes,,,,252.506,3.93
+white_snr0,Karen,check the pantograph brushes,,,,269.408,3.93
+babble_snr5,Karen,check the pantograph brushes,,,,242.923,3.93
+clean,Karen,the ground connector looks fine,,,,250.189,3.9
+white_snr10,Karen,the ground connector looks fine,,,,263.037,3.9
+white_snr0,Karen,the ground connector looks fine,,,,291.007,3.9
+babble_snr5,Karen,the ground connector looks fine,,,,243.754,3.9
+clean,Karen,step on the ladder carefully,,,,233.369,3.72
+white_snr10,Karen,step on the ladder carefully,,,,239.033,3.72
+white_snr0,Karen,step on the ladder carefully,,,,249.725,3.72
+babble_snr5,Karen,step on the ladder carefully,,,,228.641,3.72
+clean,Karen,is the power off,,,,200.986,3.26
+white_snr10,Karen,is the power off,,,,213.086,3.26
+white_snr0,Karen,is the power off,,,,215.815,3.26
+babble_snr5,Karen,is the power off,,,,206.886,3.26
+clean,Karen,the previous inspection was yesterday,,,,263.955,4.28
+white_snr10,Karen,the previous inspection was yesterday,,,,274.037,4.28
+white_snr0,Karen,the previous inspection was yesterday,,,,281.737,4.28
+babble_snr5,Karen,the previous inspection was yesterday,,,,275.124,4.28
+clean,Karen,hello how are you,,,,204.997,3.22
+white_snr10,Karen,hello how are you,,,,228.971,3.22
+white_snr0,Karen,hello how are you,,,,233.956,3.22
+babble_snr5,Karen,hello how are you,,,,216.817,3.22
+clean,Karen,I think it is on the left,,,,220.648,3.57
+white_snr10,Karen,I think it is on the left,,,,231.903,3.57
+white_snr0,Karen,I think it is on the left,,,,246.559,3.57
+babble_snr5,Karen,I think it is on the left,,,,222.304,3.57
+clean,Karen,nest,,NEXT,,171.442,2.68
+white_snr10,Karen,nest,,NEXT,,169.211,2.68
+white_snr0,Karen,nest,,,,176.905,2.68
+babble_snr5,Karen,nest,,,,177.946,2.68
+clean,Karen,repair,,REPEAT,,174.202,2.75
+white_snr10,Karen,repair,,REPEAT,,177.247,2.75
+white_snr0,Karen,repair,,,,174.85,2.75
+babble_snr5,Karen,repair,,,,175.076,2.75
+clean,Karen,photo,,,,173.483,2.73
+white_snr10,Karen,photo,,,,175.868,2.73
+white_snr0,Karen,photo,,,,183.574,2.73
+babble_snr5,Karen,photo,,,,174.33,2.73
+clean,Moira,next step,NEXT,NEXT,0.84,184.987,2.96
+white_snr10,Moira,next step,NEXT,NEXT,0.84,183.981,2.96
+white_snr0,Moira,next step,NEXT,NEXT,0.24,185.265,2.96
+babble_snr5,Moira,next step,NEXT,NEXT,0.84,187.636,2.96
+clean,Moira,next,NEXT,NEXT,1.04,175.564,2.76
+white_snr10,Moira,next,NEXT,NEXT,0.84,170.696,2.76
+white_snr0,Moira,next,NEXT,NEXT,,184.242,2.76
+babble_snr5,Moira,next,NEXT,,,175.694,2.76
+clean,Moira,previous step,PREVIOUS,PREVIOUS,1.0,187.386,3
+white_snr10,Moira,previous step,PREVIOUS,PREVIOUS,0.8,184.749,3
+white_snr0,Moira,previous step,PREVIOUS,,,186.759,3
+babble_snr5,Moira,previous step,PREVIOUS,,,199.423,3
+clean,Moira,go back,PREVIOUS,PREVIOUS,1.04,175.712,2.76
+white_snr10,Moira,go back,PREVIOUS,PREVIOUS,0.84,173.727,2.76
+white_snr0,Moira,go back,PREVIOUS,,,190.627,2.76
+babble_snr5,Moira,go back,PREVIOUS,PREVIOUS,1.04,181.109,2.76
+clean,Moira,confirm step,CONFIRM,CONFIRM,0.9,185.986,3.1
+white_snr10,Moira,confirm step,CONFIRM,CONFIRM,0.9,189.817,3.1
+white_snr0,Moira,confirm step,CONFIRM,CONFIRM,0.9,190.503,3.1
+babble_snr5,Moira,confirm step,CONFIRM,CONFIRM,0.9,195.807,3.1
+clean,Moira,confirm,CONFIRM,CONFIRM,0.95,168.123,2.85
+white_snr10,Moira,confirm,CONFIRM,CONFIRM,0.95,176.818,2.85
+white_snr0,Moira,confirm,CONFIRM,CONFIRM,0.95,174.611,2.85
+babble_snr5,Moira,confirm,CONFIRM,,,182.759,2.85
+clean,Moira,take photo,PHOTO,PHOTO,0.98,186.748,3.02
+white_snr10,Moira,take photo,PHOTO,PHOTO,0.98,185.867,3.02
+white_snr0,Moira,take photo,PHOTO,PHOTO,0.98,188.552,3.02
+babble_snr5,Moira,take photo,PHOTO,,,194.299,3.02
+clean,Moira,repeat step,REPEAT,REPEAT,0.86,184.446,2.94
+white_snr10,Moira,repeat step,REPEAT,REPEAT,0.86,178.134,2.94
+white_snr0,Moira,repeat step,REPEAT,REPEAT,0.66,186.059,2.94
+babble_snr5,Moira,repeat step,REPEAT,,,162.818,2.94
+clean,Moira,repeat,REPEAT,REPEAT,0.87,146.915,2.73
+white_snr10,Moira,repeat,REPEAT,REPEAT,0.87,144.335,2.73
+white_snr0,Moira,repeat,REPEAT,REPEAT,0.87,165.928,2.73
+babble_snr5,Moira,repeat,REPEAT,,,173.828,2.73
+clean,Moira,validation on,VALIDATION_ON,VALIDATION_ON,0.85,199.5,3.15
+white_snr10,Moira,validation on,VALIDATION_ON,VALIDATION_ON,0.85,199.79,3.15
+white_snr0,Moira,validation on,VALIDATION_ON,VALIDATION_ON,0.85,200.172,3.15
+babble_snr5,Moira,validation on,VALIDATION_ON,,,203.27,3.15
+clean,Moira,validation off,VALIDATION_OFF,VALIDATION_OFF,0.94,199.119,3.26
+white_snr10,Moira,validation off,VALIDATION_OFF,VALIDATION_ON,,202.187,3.26
+white_snr0,Moira,validation off,VALIDATION_OFF,VALIDATION_ON,,196.998,3.26
+babble_snr5,Moira,validation off,VALIDATION_OFF,VALIDATION_ON,,204.286,3.26
+clean,Moira,filter on,FILTER_ON,FILTER_ON,0.91,164.844,2.89
+white_snr10,Moira,filter on,FILTER_ON,FILTER_ON,0.91,174.349,2.89
+white_snr0,Moira,filter on,FILTER_ON,FILTER_ON,,188.694,2.89
+babble_snr5,Moira,filter on,FILTER_ON,,,180.269,2.89
+clean,Moira,filter off,FILTER_OFF,FILTER_OFF,0.99,186.441,3.01
+white_snr10,Moira,filter off,FILTER_OFF,FILTER_ON,,187.74,3.01
+white_snr0,Moira,filter off,FILTER_OFF,FILTER_ON,,205.134,3.01
+babble_snr5,Moira,filter off,FILTER_OFF,NEXT,,197.276,3.01
+clean,Moira,the next train is late,,,,211.075,3.49
+white_snr10,Moira,the next train is late,,,,219.802,3.49
+white_snr0,Moira,the next train is late,,,,244.106,3.49
+babble_snr5,Moira,the next train is late,,,,219.042,3.49
+clean,Moira,please confirm the order with the depot,,,,264.862,4.19
+white_snr10,Moira,please confirm the order with the depot,,CONFIRM,,260.707,4.19
+white_snr0,Moira,please confirm the order with the depot,,CONFIRM|CONFIRM,,159.75,4.19
+babble_snr5,Moira,please confirm the order with the depot,,,,172.32,4.19
+clean,Moira,can you repeat that please,,,,148.82,3.7
+white_snr10,Moira,can you repeat that please,,,,163.439,3.7
+white_snr0,Moira,can you repeat that please,,REPEAT,,149.871,3.7
+babble_snr5,Moira,can you repeat that please,,,,153.238,3.7
+clean,Moira,we will take a photo later,,,,149.653,3.84
+white_snr10,Moira,we will take a photo later,,,,151.695,3.84
+white_snr0,Moira,we will take a photo later,,PHOTO,,153.83,3.84
+babble_snr5,Moira,we will take a photo later,,,,156.832,3.84
+clean,Moira,go back to the workshop after lunch,,,,176.096,4.4
+white_snr10,Moira,go back to the workshop after lunch,,,,174.093,4.4
+white_snr0,Moira,go back to the workshop after lunch,,PREVIOUS,,181.592,4.4
+babble_snr5,Moira,go back to the workshop after lunch,,,,177.649,4.4
+clean,Moira,the filter is clean,,,,130.193,3.31
+white_snr10,Moira,the filter is clean,,,,128.593,3.31
+white_snr0,Moira,the filter is clean,,,,146.187,3.31
+babble_snr5,Moira,the filter is clean,,,,140.912,3.31
+clean,Moira,turn the validation off later,,,,154.386,3.95
+white_snr10,Moira,turn the validation off later,,,,155.89,3.95
+white_snr0,Moira,turn the validation off later,,VALIDATION_ON,,155.757,3.95
+babble_snr5,Moira,turn the validation off later,,NEXT,,161.13,3.95
+clean,Moira,next week we change the brushes,,,,166.497,4.15
+white_snr10,Moira,next week we change the brushes,,,,167.532,4.15
+white_snr0,Moira,next week we change the brushes,,REPEAT,,173.937,4.15
+babble_snr5,Moira,next week we change the brushes,,,,172.665,4.15
+clean,Moira,check the pantograph brushes,,,,153.788,3.83
+white_snr10,Moira,check the pantograph brushes,,,,156.514,3.83
+white_snr0,Moira,check the pantograph brushes,,,,163.221,3.83
+babble_snr5,Moira,check the pantograph brushes,,,,148.644,3.83
+clean,Moira,the ground connector looks fine,,,,154.774,3.96
+white_snr10,Moira,the ground connector looks fine,,,,164.6,3.96
+white_snr0,Moira,the ground connector looks fine,,,,162.972,3.96
+babble_snr5,Moira,the ground connector looks fine,,,,138.026,3.96
+clean,Moira,step on the ladder carefully,,,,134.538,3.64
+white_snr10,Moira,step on the ladder carefully,,,,134.239,3.64
+white_snr0,Moira,step on the ladder carefully,,CONFIRM,,130.588,3.64
+babble_snr5,Moira,step on the ladder carefully,,,,134.401,3.64
+clean,Moira,is the power off,,,,114.635,3.21
+white_snr10,Moira,is the power off,,,,121.245,3.21
+white_snr0,Moira,is the power off,,,,124.422,3.21
+babble_snr5,Moira,is the power off,,,,119.364,3.21
+clean,Moira,the previous inspection was yesterday,,,,155.267,4.39
+white_snr10,Moira,the previous inspection was yesterday,,,,162.912,4.39
+white_snr0,Moira,the previous inspection was yesterday,,,,162.767,4.39
+babble_snr5,Moira,the previous inspection was yesterday,,,,157.323,4.39
+clean,Moira,hello how are you,,,,110.223,3.14
+white_snr10,Moira,hello how are you,,,,115.901,3.14
+white_snr0,Moira,hello how are you,,,,119.36,3.14
+babble_snr5,Moira,hello how are you,,,,107.286,3.14
+clean,Moira,I think it is on the left,,,,127.499,3.6
+white_snr10,Moira,I think it is on the left,,,,133.174,3.6
+white_snr0,Moira,I think it is on the left,,,,132.891,3.6
+babble_snr5,Moira,I think it is on the left,,,,124.456,3.6
+clean,Moira,nest,,NEXT,,90.054,2.66
+white_snr10,Moira,nest,,NEXT,,94.004,2.66
+white_snr0,Moira,nest,,,,161.55,2.66
+babble_snr5,Moira,nest,,,,179.554,2.66
+clean,Moira,repair,,,,175.608,2.72
+white_snr10,Moira,repair,,REPEAT,,173.631,2.72
+white_snr0,Moira,repair,,,,183.099,2.72
+babble_snr5,Moira,repair,,,,119.907,2.72
+clean,Moira,photo,,,,109.782,2.71
+white_snr10,Moira,photo,,,,110.224,2.71
+white_snr0,Moira,photo,,,,110.769,2.71
+babble_snr5,Moira,photo,,,,111.948,2.71
+clean,Rishi,next step,NEXT,NEXT,0.9,115.794,2.9
+white_snr10,Rishi,next step,NEXT,NEXT,0.9,114.296,2.9
+white_snr0,Rishi,next step,NEXT,NEXT,0.7,114.269,2.9
+babble_snr5,Rishi,next step,NEXT,NEXT,0.9,113.427,2.9
+clean,Rishi,next,NEXT,NEXT,0.88,110.194,2.72
+white_snr10,Rishi,next,NEXT,NEXT,0.88,115.039,2.72
+white_snr0,Rishi,next,NEXT,NEXT,,124.422,2.72
+babble_snr5,Rishi,next,NEXT,NEXT,0.88,113.716,2.72
+clean,Rishi,previous step,PREVIOUS,PREVIOUS,0.88,119.636,2.92
+white_snr10,Rishi,previous step,PREVIOUS,PREVIOUS,0.88,120.263,2.92
+white_snr0,Rishi,previous step,PREVIOUS,,,128.01,2.92
+babble_snr5,Rishi,previous step,PREVIOUS,,,129.298,2.92
+clean,Rishi,go back,PREVIOUS,PREVIOUS,0.99,112.37,2.81
+white_snr10,Rishi,go back,PREVIOUS,PREVIOUS,0.79,115.645,2.81
+white_snr0,Rishi,go back,PREVIOUS,PREVIOUS,0.99,114.524,2.81
+babble_snr5,Rishi,go back,PREVIOUS,,,127.7,2.81
+clean,Rishi,confirm step,CONFIRM,CONFIRM,0.83,120.11,2.97
+white_snr10,Rishi,confirm step,CONFIRM,CONFIRM,1.03,119.896,2.97
+white_snr0,Rishi,confirm step,CONFIRM,CONFIRM,0.83,116.872,2.97
+babble_snr5,Rishi,confirm step,CONFIRM,,,120.768,2.97
+clean,Rishi,confirm,CONFIRM,CONFIRM,0.99,114.135,2.81
+white_snr10,Rishi,confirm,CONFIRM,CONFIRM,0.99,111.018,2.81
+white_snr0,Rishi,confirm,CONFIRM,CONFIRM,0.79,110.501,2.81
+babble_snr5,Rishi,confirm,CONFIRM,,,116.335,2.81
+clean,Rishi,take photo,PHOTO,PHOTO,0.88,121.122,2.92
+white_snr10,Rishi,take photo,PHOTO,PHOTO,0.88,119.261,2.92
+white_snr0,Rishi,take photo,PHOTO,PHOTO,0.88,121.335,2.92
+babble_snr5,Rishi,take photo,PHOTO,,,128.183,2.92
+clean,Rishi,repeat step,REPEAT,REPEAT,0.85,117.192,2.95
+white_snr10,Rishi,repeat step,REPEAT,REPEAT,0.85,125.861,2.95
+white_snr0,Rishi,repeat step,REPEAT,REPEAT,0.65,114.178,2.95
+babble_snr5,Rishi,repeat step,REPEAT,REPEAT|VALIDATION_ON,,107.76,2.95
+clean,Rishi,repeat,REPEAT,REPEAT,1.0,97.851,2.8
+white_snr10,Rishi,repeat,REPEAT,REPEAT,0.8,95.613,2.8
+white_snr0,Rishi,repeat,REPEAT,REPEAT,0.8,109.851,2.8
+babble_snr5,Rishi,repeat,REPEAT,,,114.596,2.8
+clean,Rishi,validation on,VALIDATION_ON,VALIDATION_ON,0.84,128.483,3.36
+white_snr10,Rishi,validation on,VALIDATION_ON,VALIDATION_ON,0.84,128.989,3.36
+white_snr0,Rishi,validation on,VALIDATION_ON,VALIDATION_ON,0.84,126.812,3.36
+babble_snr5,Rishi,validation on,VALIDATION_ON,,,128.248,3.36
+clean,Rishi,validation off,VALIDATION_OFF,VALIDATION_OFF,0.92,130.506,3.28
+white_snr10,Rishi,validation off,VALIDATION_OFF,VALIDATION_OFF,0.72,129.607,3.28
+white_snr0,Rishi,validation off,VALIDATION_OFF,VALIDATION_OFF,0.72,127.999,3.28
+babble_snr5,Rishi,validation off,VALIDATION_OFF,,,134.543,3.28
+clean,Rishi,filter on,FILTER_ON,FILTER_ON,0.88,120.135,2.92
+white_snr10,Rishi,filter on,FILTER_ON,FILTER_ON,0.88,120.803,2.92
+white_snr0,Rishi,filter on,FILTER_ON,CONFIRM,,120.553,2.92
+babble_snr5,Rishi,filter on,FILTER_ON,,,125.275,2.92
+clean,Rishi,filter off,FILTER_OFF,FILTER_OFF,0.96,115.885,2.84
+white_snr10,Rishi,filter off,FILTER_OFF,FILTER_OFF,0.96,113.358,2.84
+white_snr0,Rishi,filter off,FILTER_OFF,FILTER_OFF,0.96,113.96,2.84
+babble_snr5,Rishi,filter off,FILTER_OFF,FILTER_OFF,0.96,111.657,2.84
+clean,Rishi,the next train is late,,,,142.393,3.61
+white_snr10,Rishi,the next train is late,,,,147.029,3.61
+white_snr0,Rishi,the next train is late,,NEXT,,159.172,3.61
+babble_snr5,Rishi,the next train is late,,,,142.712,3.61
+clean,Rishi,please confirm the order with the depot,,,,165.678,4.15
+white_snr10,Rishi,please confirm the order with the depot,,,,185.007,4.15
+white_snr0,Rishi,please confirm the order with the depot,,CONFIRM,,256.339,4.15
+babble_snr5,Rishi,please confirm the order with the depot,,,,256.049,4.15
+clean,Rishi,can you repeat that please,,,,230.465,3.74
+white_snr10,Rishi,can you repeat that please,,,,231.946,3.74
+white_snr0,Rishi,can you repeat that please,,,,230.848,3.74
+babble_snr5,Rishi,can you repeat that please,,,,236.461,3.74
+clean,Rishi,we will take a photo later,,,,245.22,3.95
+white_snr10,Rishi,we will take a photo later,,,,244.609,3.95
+white_snr0,Rishi,we will take a photo later,,,,243.494,3.95
+babble_snr5,Rishi,we will take a photo later,,,,232.534,3.95
+clean,Rishi,go back to the workshop after lunch,,,,274.178,4.44
+white_snr10,Rishi,go back to the workshop after lunch,,,,277.375,4.44
+white_snr0,Rishi,go back to the workshop after lunch,,PREVIOUS,,272.619,4.44
+babble_snr5,Rishi,go back to the workshop after lunch,,,,271.193,4.44
+clean,Rishi,the filter is clean,,,,203.556,3.38
+white_snr10,Rishi,the filter is clean,,,,218.834,3.38
+white_snr0,Rishi,the filter is clean,,REPEAT,,204.234,3.38
+babble_snr5,Rishi,the filter is clean,,,,176.585,3.38
+clean,Rishi,turn the validation off later,,,,159.275,4.03
+white_snr10,Rishi,turn the validation off later,,,,157.396,4.03
+white_snr0,Rishi,turn the validation off later,,,,160.822,4.03
+babble_snr5,Rishi,turn the validation off later,,,,158.669,4.03
+clean,Rishi,next week we change the brushes,,,,146.958,4.1
+white_snr10,Rishi,next week we change the brushes,,,,128.681,4.1
+white_snr0,Rishi,next week we change the brushes,,,,136.305,4.1
+babble_snr5,Rishi,next week we change the brushes,,,,150.559,4.1
+clean,Rishi,check the pantograph brushes,,,,165.783,3.95
+white_snr10,Rishi,check the pantograph brushes,,,,243.307,3.95
+white_snr0,Rishi,check the pantograph brushes,,,,263.52,3.95
+babble_snr5,Rishi,check the pantograph brushes,,,,228.775,3.95
+clean,Rishi,the ground connector looks fine,,,,234.139,3.91
+white_snr10,Rishi,the ground connector looks fine,,,,252.775,3.91
+white_snr0,Rishi,the ground connector looks fine,,,,257.506,3.91
+babble_snr5,Rishi,the ground connector looks fine,,,,244.274,3.91
+clean,Rishi,step on the ladder carefully,,,,250.512,3.94
+white_snr10,Rishi,step on the ladder carefully,,,,252.067,3.94
+white_snr0,Rishi,step on the ladder carefully,,,,252.596,3.94
+babble_snr5,Rishi,step on the ladder carefully,,,,152.913,3.94
+clean,Rishi,is the power off,,,,126.558,3.15
+white_snr10,Rishi,is the power off,,,,129.602,3.15
+white_snr0,Rishi,is the power off,,,,137.24,3.15
+babble_snr5,Rishi,is the power off,,,,130.095,3.15
+clean,Rishi,the previous inspection was yesterday,,,,175.914,4.47
+white_snr10,Rishi,the previous inspection was yesterday,,,,181.494,4.47
+white_snr0,Rishi,the previous inspection was yesterday,,REPEAT,,180.914,4.47
+babble_snr5,Rishi,the previous inspection was yesterday,,,,188.147,4.47
+clean,Rishi,hello how are you,,,,133.053,3.24
+white_snr10,Rishi,hello how are you,,,,130.022,3.24
+white_snr0,Rishi,hello how are you,,,,136.048,3.24
+babble_snr5,Rishi,hello how are you,,,,128.267,3.24
+clean,Rishi,I think it is on the left,,,,155.131,3.79
+white_snr10,Rishi,I think it is on the left,,,,157.529,3.79
+white_snr0,Rishi,I think it is on the left,,FILTER_ON,,148.834,3.79
+babble_snr5,Rishi,I think it is on the left,,,,148.894,3.79
+clean,Rishi,nest,,NEXT,,108.143,2.69
+white_snr10,Rishi,nest,,NEXT,,111.62,2.69
+white_snr0,Rishi,nest,,,,125.481,2.69
+babble_snr5,Rishi,nest,,,,108.494,2.69
+clean,Rishi,repair,,REPEAT,,98.598,2.9
+white_snr10,Rishi,repair,,REPEAT,,104.433,2.9
+white_snr0,Rishi,repair,,,,123.601,2.9
+babble_snr5,Rishi,repair,,,,111.432,2.9
+clean,Rishi,photo,,,,108.629,2.67
+white_snr10,Rishi,photo,,,,109.262,2.67
+white_snr0,Rishi,photo,,,,108.949,2.67
+babble_snr5,Rishi,photo,,,,117.647,2.67
+clean,Tessa,next step,NEXT,NEXT,0.87,117.519,2.93
+white_snr10,Tessa,next step,NEXT,NEXT,0.87,118.982,2.93
+white_snr0,Tessa,next step,NEXT,,,129.268,2.93
+babble_snr5,Tessa,next step,NEXT,,,122.157,2.93
+clean,Tessa,next,NEXT,NEXT,0.89,109.712,2.71
+white_snr10,Tessa,next,NEXT,NEXT,0.89,106.463,2.71
+white_snr0,Tessa,next,NEXT,,,115.228,2.71
+babble_snr5,Tessa,next,NEXT,,,115.956,2.71
+clean,Tessa,previous step,PREVIOUS,PREVIOUS,1.0,122.338,3
+white_snr10,Tessa,previous step,PREVIOUS,PREVIOUS,1.0,118.277,3
+white_snr0,Tessa,previous step,PREVIOUS,,,125.212,3
+babble_snr5,Tessa,previous step,PREVIOUS,,,122.098,3
+clean,Tessa,go back,PREVIOUS,PREVIOUS,0.87,109.086,2.73
+white_snr10,Tessa,go back,PREVIOUS,PREVIOUS,0.87,109.995,2.73
+white_snr0,Tessa,go back,PREVIOUS,,,116.449,2.73
+babble_snr5,Tessa,go back,PREVIOUS,,,109.358,2.73
+clean,Tessa,confirm step,CONFIRM,CONFIRM,0.85,126.564,3.15
+white_snr10,Tessa,confirm step,CONFIRM,CONFIRM,0.85,126.397,3.15
+white_snr0,Tessa,confirm step,CONFIRM,,,134.112,3.15
+babble_snr5,Tessa,confirm step,CONFIRM,,,130.987,3.15
+clean,Tessa,confirm,CONFIRM,CONFIRM,0.94,111.817,2.86
+white_snr10,Tessa,confirm,CONFIRM,CONFIRM,0.94,116.649,2.86
+white_snr0,Tessa,confirm,CONFIRM,,,124.176,2.86
+babble_snr5,Tessa,confirm,CONFIRM,,,120.271,2.86
+clean,Tessa,take photo,PHOTO,PHOTO,0.93,120.752,3.07
+white_snr10,Tessa,take photo,PHOTO,PHOTO,0.93,120.529,3.07
+white_snr0,Tessa,take photo,PHOTO,PHOTO,0.93,118.965,3.07
+babble_snr5,Tessa,take photo,PHOTO,PHOTO,0.73,121.289,3.07
+clean,Tessa,repeat step,REPEAT,REPEAT,0.85,116.746,2.95
+white_snr10,Tessa,repeat step,REPEAT,REPEAT,0.85,118.138,2.95
+white_snr0,Tessa,repeat step,REPEAT,,,126.927,2.95
+babble_snr5,Tessa,repeat step,REPEAT,,,126.954,2.95
+clean,Tessa,repeat,REPEAT,REPEAT,0.85,109.378,2.75
+white_snr10,Tessa,repeat,REPEAT,REPEAT,0.85,108.563,2.75
+white_snr0,Tessa,repeat,REPEAT,,,114.326,2.75
+babble_snr5,Tessa,repeat,REPEAT,,,111.969,2.75
+clean,Tessa,validation on,VALIDATION_ON,VALIDATION_ON,0.83,125.61,3.17
+white_snr10,Tessa,validation on,VALIDATION_ON,VALIDATION_ON,0.83,126.326,3.17
+white_snr0,Tessa,validation on,VALIDATION_ON,,,134.241,3.17
+babble_snr5,Tessa,validation on,VALIDATION_ON,,,130.799,3.17
+clean,Tessa,validation off,VALIDATION_OFF,VALIDATION_OFF,0.9,129.378,3.3
+white_snr10,Tessa,validation off,VALIDATION_OFF,VALIDATION_OFF,0.7,128.529,3.3
+white_snr0,Tessa,validation off,VALIDATION_OFF,,,146.613,3.3
+babble_snr5,Tessa,validation off,VALIDATION_OFF,,,133.05,3.3
+clean,Tessa,filter on,FILTER_ON,FILTER_ON,0.93,110.888,2.87
+white_snr10,Tessa,filter on,FILTER_ON,FILTER_ON,0.93,115.137,2.87
+white_snr0,Tessa,filter on,FILTER_ON,,,118.69,2.87
+babble_snr5,Tessa,filter on,FILTER_ON,,,115.96,2.87
+clean,Tessa,filter off,FILTER_OFF,FILTER_OFF,0.98,119.057,3.02
+white_snr10,Tessa,filter off,FILTER_OFF,FILTER_OFF,0.78,119.601,3.02
+white_snr0,Tessa,filter off,FILTER_OFF,,,126.054,3.02
+babble_snr5,Tessa,filter off,FILTER_OFF,FILTER_OFF|FILTER_ON,,125.586,3.02
+clean,Tessa,the next train is late,,,,144.276,3.58
+white_snr10,Tessa,the next train is late,,,,137.494,3.58
+white_snr0,Tessa,the next train is late,,,,159.448,3.58
+babble_snr5,Tessa,the next train is late,,,,138.917,3.58
+clean,Tessa,please confirm the order with the depot,,,,171.658,4.31
+white_snr10,Tessa,please confirm the order with the depot,,,,174.161,4.31
+white_snr0,Tessa,please confirm the order with the depot,,,,194.286,4.31
+babble_snr5,Tessa,please confirm the order with the depot,,,,166.871,4.31
+clean,Tessa,can you repeat that please,,,,155.996,3.85
+white_snr10,Tessa,can you repeat that please,,REPEAT,,148.697,3.85
+white_snr0,Tessa,can you repeat that please,,,,159.421,3.85
+babble_snr5,Tessa,can you repeat that please,,,,155.296,3.85
+clean,Tessa,we will take a photo later,,,,156.988,3.93
+white_snr10,Tessa,we will take a photo later,,,,164.814,3.93
+white_snr0,Tessa,we will take a photo later,,,,183.711,3.93
+babble_snr5,Tessa,we will take a photo later,,,,168.57,3.93
+clean,Tessa,go back to the workshop after lunch,,,,177.086,4.45
+white_snr10,Tessa,go back to the workshop after lunch,,,,188.248,4.45
+white_snr0,Tessa,go back to the workshop after lunch,,,,200.599,4.45
+babble_snr5,Tessa,go back to the workshop after lunch,,,,188.215,4.45
+clean,Tessa,the filter is clean,,,,214.839,3.47
+white_snr10,Tessa,the filter is clean,,,,215.874,3.47
+white_snr0,Tessa,the filter is clean,,,,249.038,3.47
+babble_snr5,Tessa,the filter is clean,,,,224.141,3.47
+clean,Tessa,turn the validation off later,,,,256.021,4.17
+white_snr10,Tessa,turn the validation off later,,,,257.246,4.17
+white_snr0,Tessa,turn the validation off later,,,,281.122,4.17
+babble_snr5,Tessa,turn the validation off later,,,,254.585,4.17
+clean,Tessa,next week we change the brushes,,,,259.986,4.2
+white_snr10,Tessa,next week we change the brushes,,,,273.735,4.2
+white_snr0,Tessa,next week we change the brushes,,,,305.135,4.2
+babble_snr5,Tessa,next week we change the brushes,,,,269.055,4.2
+clean,Tessa,check the pantograph brushes,,,,248.913,4.05
+white_snr10,Tessa,check the pantograph brushes,,,,259.726,4.05
+white_snr0,Tessa,check the pantograph brushes,,,,288.923,4.05
+babble_snr5,Tessa,check the pantograph brushes,,,,235.85,4.05
+clean,Tessa,the ground connector looks fine,,,,250.043,4.08
+white_snr10,Tessa,the ground connector looks fine,,,,264.597,4.08
+white_snr0,Tessa,the ground connector looks fine,,,,294.35,4.08
+babble_snr5,Tessa,the ground connector looks fine,,,,236.038,4.08
+clean,Tessa,step on the ladder carefully,,,,235.861,3.84
+white_snr10,Tessa,step on the ladder carefully,,,,244.98,3.84
+white_snr0,Tessa,step on the ladder carefully,,,,252.319,3.84
+babble_snr5,Tessa,step on the ladder carefully,,,,238.983,3.84
+clean,Tessa,is the power off,,,,165.009,3.25
+white_snr10,Tessa,is the power off,,,,137.434,3.25
+white_snr0,Tessa,is the power off,,,,137.356,3.25
+babble_snr5,Tessa,is the power off,,,,130.572,3.25
+clean,Tessa,the previous inspection was yesterday,,,,177.777,4.51
+white_snr10,Tessa,the previous inspection was yesterday,,,,184.79,4.51
+white_snr0,Tessa,the previous inspection was yesterday,,,,205.065,4.51
+babble_snr5,Tessa,the previous inspection was yesterday,,,,173.371,4.51
+clean,Tessa,hello how are you,,,,131.217,3.38
+white_snr10,Tessa,hello how are you,,,,190.097,3.38
+white_snr0,Tessa,hello how are you,,,,223.632,3.38
+babble_snr5,Tessa,hello how are you,,,,211.243,3.38
+clean,Tessa,I think it is on the left,,,,236.018,3.73
+white_snr10,Tessa,I think it is on the left,,,,246.452,3.73
+white_snr0,Tessa,I think it is on the left,,,,253.632,3.73
+babble_snr5,Tessa,I think it is on the left,,,,228.439,3.73
+clean,Tessa,nest,,NEXT,,171.237,2.68
+white_snr10,Tessa,nest,,NEXT,,168.818,2.68
+white_snr0,Tessa,nest,,,,181.462,2.68
+babble_snr5,Tessa,nest,,,,177.195,2.68
+clean,Tessa,repair,,REPEAT,,171.237,2.76
+white_snr10,Tessa,repair,,,,184.119,2.76
+white_snr0,Tessa,repair,,,,185.092,2.76
+babble_snr5,Tessa,repair,,,,180.018,2.76
+clean,Tessa,photo,,,,174.827,2.78
+white_snr10,Tessa,photo,,,,173.651,2.78
+white_snr0,Tessa,photo,,,,171.79,2.78
+babble_snr5,Tessa,photo,,,,184.597,2.78
