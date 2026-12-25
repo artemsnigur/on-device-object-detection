@@ -6,6 +6,8 @@ two Android phones, one of them also with Epson Moverio BT-40 glasses. It covers
 way: training, quantization, the Android app that runs and measures the models, the raw data
 from the phones, and the code that turns the data into every table below.
 
+This work is part of my research at [RCM2+](https://rcm2pt.org), a research centre in Coimbra, Portugal.
+
 ![Detection quality against processing time for six models on two phones](docs/figures/speed_quality.png)
 
 **Result:** YOLO26n quantized to mixed INT8 is the best trade-off. It scores 15 points more
