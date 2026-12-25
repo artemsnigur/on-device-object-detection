@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="32dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="YoloMini Research"
+        android:textColor="#00FF00"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="8dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AR Inspection Assistant"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="64dp"/>
+
+    <Button
+        android:id="@+id/startButton"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:backgroundTint="#00FF00"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:elevation="5dp"
+        android:text="Start Maintenance Session" />
+    <Button android:id="@+id/benchmarkButton"
+        android:layout_width="match_parent" android:layout_height="60dp"
+        android:layout_marginTop="20dp" android:text="Model benchmark"
+        android:backgroundTint="#DCE9FF" android:textColor="#111827" />
+    <Button android:id="@+id/voiceBenchmarkButton"
+        android:layout_width="match_parent" android:layout_height="60dp"
+        android:layout_marginTop="20dp" android:text="Voice benchmark"
+        android:backgroundTint="#DCE9FF" android:textColor="#111827" />
+</LinearLayout>

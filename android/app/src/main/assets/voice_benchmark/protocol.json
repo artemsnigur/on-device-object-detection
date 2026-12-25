@@ -1,0 +1,2303 @@
+{
+ "version": 1,
+ "voices": [
+  "Samantha",
+  "Reed (English (US))",
+  "Eddy (English (US))",
+  "Daniel",
+  "Flo (English (UK))",
+  "Shelley (English (UK))",
+  "Karen",
+  "Moira",
+  "Rishi",
+  "Tessa"
+ ],
+ "commands": {
+  "NEXT": [
+   "next step",
+   "next"
+  ],
+  "PREVIOUS": [
+   "previous step",
+   "go back"
+  ],
+  "CONFIRM": [
+   "confirm step",
+   "confirm"
+  ],
+  "PHOTO": [
+   "take photo"
+  ],
+  "REPEAT": [
+   "repeat step",
+   "repeat"
+  ],
+  "VALIDATION_ON": [
+   "validation on"
+  ],
+  "VALIDATION_OFF": [
+   "validation off"
+  ],
+  "FILTER_ON": [
+   "filter on"
+  ],
+  "FILTER_OFF": [
+   "filter off"
+  ]
+ },
+ "negatives": [
+  "the next train is late",
+  "please confirm the order with the depot",
+  "can you repeat that please",
+  "we will take a photo later",
+  "go back to the workshop after lunch",
+  "the filter is clean",
+  "turn the validation off later",
+  "next week we change the brushes",
+  "check the pantograph brushes",
+  "the ground connector looks fine",
+  "step on the ladder carefully",
+  "is the power off",
+  "the previous inspection was yesterday",
+  "hello how are you",
+  "I think it is on the left",
+  "nest",
+  "repair",
+  "photo"
+ ],
+ "babble_sentences": [
+  "the next train is late",
+  "please confirm the order with the depot",
+  "can you repeat that please",
+  "we will take a photo later",
+  "go back to the workshop after lunch",
+  "the filter is clean",
+  "turn the validation off later",
+  "next week we change the brushes",
+  "check the pantograph brushes",
+  "the ground connector looks fine",
+  "step on the ladder carefully",
+  "is the power off",
+  "the previous inspection was yesterday",
+  "hello how are you",
+  "I think it is on the left"
+ ],
+ "conditions": [
+  {
+   "key": "clean"
+  },
+  {
+   "key": "white_snr10",
+   "noise": "white",
+   "snr_db": 10
+  },
+  {
+   "key": "white_snr0",
+   "noise": "white",
+   "snr_db": 0
+  },
+  {
+   "key": "babble_snr5",
+   "noise": "babble",
+   "snr_db": 5,
+   "talkers": 3
+  }
+ ],
+ "sample_rate": 16000,
+ "lead_silence_s": 0.6,
+ "tail_silence_s": 1.6,
+ "seed": 20261116,
+ "chunk_bytes": 6400,
+ "speech": [
+  {
+   "file": "speech/samantha__next_step.wav",
+   "voice": "Samantha",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "fc76f01f37fe1abe95c5710b59fcc7e74a52788478a69aa33238207c3bdb952b"
+  },
+  {
+   "file": "speech/samantha__next.wav",
+   "voice": "Samantha",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "3231f110ccaf6e202841929c43e5f61e7bee196dc4218c102408165dfa353d52"
+  },
+  {
+   "file": "speech/samantha__previous_step.wav",
+   "voice": "Samantha",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "b4bf82e024b022be28163ab704b0599892c99b80c9556d54a02603487bc9a75e"
+  },
+  {
+   "file": "speech/samantha__go_back.wav",
+   "voice": "Samantha",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "22efe0f325b6a814cdb90f0f732fd774c9bbb078140d2b95507abec744fd2a56"
+  },
+  {
+   "file": "speech/samantha__confirm_step.wav",
+   "voice": "Samantha",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "77bae75d587f0ed867e560669d84e55386272da9cdb1c586357c6dbcf28a3022"
+  },
+  {
+   "file": "speech/samantha__confirm.wav",
+   "voice": "Samantha",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "c6473fcaef85bd61c57b02397307f273d80dfb80096ea46a78f83f2e2154ca87"
+  },
+  {
+   "file": "speech/samantha__take_photo.wav",
+   "voice": "Samantha",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "ced4f843002f2de078ba15ef706f4eb908d472817273c2fdc4b7505ba9df0c90"
+  },
+  {
+   "file": "speech/samantha__repeat_step.wav",
+   "voice": "Samantha",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "c6c7d62dbabf42017a5041edb4f2653e5e88356dd34e38c18d99b6e8a2f99fb7"
+  },
+  {
+   "file": "speech/samantha__repeat.wav",
+   "voice": "Samantha",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "41d51b305a092a78fd0c51d605a0aa0229fc5e76c84214fdf15932557eefb43f"
+  },
+  {
+   "file": "speech/samantha__validation_on.wav",
+   "voice": "Samantha",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "f417e1d9b3311eee9a5683dcfee3a981746eac432c8d198c52a9c974e31e5238"
+  },
+  {
+   "file": "speech/samantha__validation_off.wav",
+   "voice": "Samantha",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "f68d2e2c62877f7e6797bee6c1114be3a9882a13f2867300308ca3746832e054"
+  },
+  {
+   "file": "speech/samantha__filter_on.wav",
+   "voice": "Samantha",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "ffa3820120c954a562a6ba04a72d5904a83297520e2ed53dc2b22fcfe5b1cc73"
+  },
+  {
+   "file": "speech/samantha__filter_off.wav",
+   "voice": "Samantha",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "4e4589381f019a12d7987bb73f713423de09b304b4414a9f00b777e4d0a32802"
+  },
+  {
+   "file": "speech/samantha__the_next_train_is_late.wav",
+   "voice": "Samantha",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "3c11f1655b4562e029e3e9f8d66da60251e3f769df10942f8942d77d9d2f7297"
+  },
+  {
+   "file": "speech/samantha__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Samantha",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "63206f813eddce611663520a338d02de7f0c079bf3b8e8477f6857c95ae2132a"
+  },
+  {
+   "file": "speech/samantha__can_you_repeat_that_please.wav",
+   "voice": "Samantha",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "b716356480d4dd1e1f9b7653964c25f897d837a7091be9fc4dbcc2e9fc4ee179"
+  },
+  {
+   "file": "speech/samantha__we_will_take_a_photo_later.wav",
+   "voice": "Samantha",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "1d4b48972a1f3594d59245a168f860bb2323a725cfac50a003dafe051889120c"
+  },
+  {
+   "file": "speech/samantha__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Samantha",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "bd193867991a8b26c4d6e23b77513c81cbda30eecf69be717d87ff34110ed7e2"
+  },
+  {
+   "file": "speech/samantha__the_filter_is_clean.wav",
+   "voice": "Samantha",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "2e964f60ed3fe44cb4d0b8789cc1393d019f621b9a3d1658e0e7187ab15266cf"
+  },
+  {
+   "file": "speech/samantha__turn_the_validation_off_later.wav",
+   "voice": "Samantha",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "2adfe3d497296d21b40165f344f334a4e0da47ba614ea3a038245c241709b3d2"
+  },
+  {
+   "file": "speech/samantha__next_week_we_change_the_brushes.wav",
+   "voice": "Samantha",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "237cc54a98a1cc4daef5f10f32532a772884f9d645d7b538953c1648294c4870"
+  },
+  {
+   "file": "speech/samantha__check_the_pantograph_brushes.wav",
+   "voice": "Samantha",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "d0f032cc05be2877d3b2db3cb7749e035c34868cd4e907139116fb5a8d800481"
+  },
+  {
+   "file": "speech/samantha__the_ground_connector_looks_fine.wav",
+   "voice": "Samantha",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "ea0f5ffb90f797da4937eec35d8c62dded49495d473c78c6ea640798ee923c93"
+  },
+  {
+   "file": "speech/samantha__step_on_the_ladder_carefully.wav",
+   "voice": "Samantha",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "edc2b8e7af18d153e378e8fb87fa5715f4df5fc9b36380ec7249f1a71701a621"
+  },
+  {
+   "file": "speech/samantha__is_the_power_off.wav",
+   "voice": "Samantha",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "2d4138a6101571bb1a9043a883de8b21e6369b5460657bee8df475fa698fd2d3"
+  },
+  {
+   "file": "speech/samantha__the_previous_inspection_was_yesterday.wav",
+   "voice": "Samantha",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "2fd9fa7696358e6eeb7b9743594e35cdbd5d399222b8804913dd7484486147dc"
+  },
+  {
+   "file": "speech/samantha__hello_how_are_you.wav",
+   "voice": "Samantha",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "060b268cc160f8e5751e7e3e12eedbf100dfdc96219240d02ad236423984e3d1"
+  },
+  {
+   "file": "speech/samantha__I_think_it_is_on_the_left.wav",
+   "voice": "Samantha",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "267594df48f73ea9028b736d9efecfb731b9d2e569597835b3798466526f88ea"
+  },
+  {
+   "file": "speech/samantha__nest.wav",
+   "voice": "Samantha",
+   "text": "nest",
+   "expected": null,
+   "sha256": "3db05ffe0f4449ac23b33e43ca559f4df14f4d3c045260600da6408f3fc149e8"
+  },
+  {
+   "file": "speech/samantha__repair.wav",
+   "voice": "Samantha",
+   "text": "repair",
+   "expected": null,
+   "sha256": "756a20778d3344b3aa6a55bc03ae02d92355457875623d96abcde52a234cda76"
+  },
+  {
+   "file": "speech/samantha__photo.wav",
+   "voice": "Samantha",
+   "text": "photo",
+   "expected": null,
+   "sha256": "b8ce9882d6035606c6793be6b39d0471a669b44e4d54ee28781f0e02aec9402e"
+  },
+  {
+   "file": "speech/reed_english_us__next_step.wav",
+   "voice": "Reed (English (US))",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "bd8182f37124aebd4363b2dfdab886c56c1a7bfebd09a9e1a60c112586ba6359"
+  },
+  {
+   "file": "speech/reed_english_us__next.wav",
+   "voice": "Reed (English (US))",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "2e967ef0a3e9085aabca8b8c81bb46d03a41704102d92a5375da6efea453c472"
+  },
+  {
+   "file": "speech/reed_english_us__previous_step.wav",
+   "voice": "Reed (English (US))",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "f3976bf27cf95bfd73f992def9eca47e55bd44262ca824204cd5ff0d8c6f5628"
+  },
+  {
+   "file": "speech/reed_english_us__go_back.wav",
+   "voice": "Reed (English (US))",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "1a339ca4a638ca09fbb3323a82495f37228b3948c798b335e9cd76e957b6ff71"
+  },
+  {
+   "file": "speech/reed_english_us__confirm_step.wav",
+   "voice": "Reed (English (US))",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "eabf7fcf12d04a8687718849a1ac22a940eb83c4f9226e00828b67686a079314"
+  },
+  {
+   "file": "speech/reed_english_us__confirm.wav",
+   "voice": "Reed (English (US))",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "1af10fd3b89caf0e3ba696e9b837eb79eed0f1e255b6ef8f0bb9be42c7745b65"
+  },
+  {
+   "file": "speech/reed_english_us__take_photo.wav",
+   "voice": "Reed (English (US))",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "c1786d2d0bfca702d969dba7e348a9a656fd2d5e1c2267f12d967db203c8393d"
+  },
+  {
+   "file": "speech/reed_english_us__repeat_step.wav",
+   "voice": "Reed (English (US))",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "da32e5572e6f7bccac4fedb28bdde900ad410b739897cbbbae153bc74b9a2531"
+  },
+  {
+   "file": "speech/reed_english_us__repeat.wav",
+   "voice": "Reed (English (US))",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "24eed965b6599ff2cdaae950ee865b39fb344e78599409024cc36c7fd8670008"
+  },
+  {
+   "file": "speech/reed_english_us__validation_on.wav",
+   "voice": "Reed (English (US))",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "825b6d5457ac8cd30f5fdf5b06e1af9ce38b6d67b1cdc501f033b2a3b2e55ea8"
+  },
+  {
+   "file": "speech/reed_english_us__validation_off.wav",
+   "voice": "Reed (English (US))",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "b6bf5da201e7db103c54fe9a61a23d5fdec60999fafb565be4bbae5c297ad175"
+  },
+  {
+   "file": "speech/reed_english_us__filter_on.wav",
+   "voice": "Reed (English (US))",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "ec4b1566eee3c8e75091f33b518b9757b4e9e4b2263eb769cdcf72b705b62c19"
+  },
+  {
+   "file": "speech/reed_english_us__filter_off.wav",
+   "voice": "Reed (English (US))",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "8a34614daa2a6c1a5a641f528fe2a811c9f181d35ccb82b95050110333e61fd5"
+  },
+  {
+   "file": "speech/reed_english_us__the_next_train_is_late.wav",
+   "voice": "Reed (English (US))",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "7479795762aa784981a0db30dcf9056dbd42edeb41a22400c3e8485738614047"
+  },
+  {
+   "file": "speech/reed_english_us__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Reed (English (US))",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "e326bae802b68925da277df63646b2fb08f05a6099c4223ac2dfe1d7066b4dfa"
+  },
+  {
+   "file": "speech/reed_english_us__can_you_repeat_that_please.wav",
+   "voice": "Reed (English (US))",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "6f1dc3978ddd86b2771742e91333cbcd45724fd7370da719336ba77855cdf50e"
+  },
+  {
+   "file": "speech/reed_english_us__we_will_take_a_photo_later.wav",
+   "voice": "Reed (English (US))",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "c7544d02b4ca33785842664bfc4b4f4ebe2e09d13564f323f627f81c55e7ceef"
+  },
+  {
+   "file": "speech/reed_english_us__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Reed (English (US))",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "e38c5b3db0073528dd9508d7fc09dee9d07a2be9aa141aed57eea6cfa0cbbffa"
+  },
+  {
+   "file": "speech/reed_english_us__the_filter_is_clean.wav",
+   "voice": "Reed (English (US))",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "fe73d635ad8f4abda71a543ee9b89893a0add3959e3bb6c3221e48c5c6e02db7"
+  },
+  {
+   "file": "speech/reed_english_us__turn_the_validation_off_later.wav",
+   "voice": "Reed (English (US))",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "c78785a3d32a395255d79d5d1f245c0cf358198df08dcc13958ac2df8eb17cb7"
+  },
+  {
+   "file": "speech/reed_english_us__next_week_we_change_the_brushes.wav",
+   "voice": "Reed (English (US))",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "201b69cca805adb380c159dbe3930c2f2bf063fd689796a7d6650feb40d3d7f3"
+  },
+  {
+   "file": "speech/reed_english_us__check_the_pantograph_brushes.wav",
+   "voice": "Reed (English (US))",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "351ae1e3a7746de8910f7dbbc6957c10f215990dab91ae96d45b5965306082d1"
+  },
+  {
+   "file": "speech/reed_english_us__the_ground_connector_looks_fine.wav",
+   "voice": "Reed (English (US))",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "0f0e82a206f5850d25d9e31fa1add491c5418e6f228f706b2562db962fbeb592"
+  },
+  {
+   "file": "speech/reed_english_us__step_on_the_ladder_carefully.wav",
+   "voice": "Reed (English (US))",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "4f3c13f3440eeb1a4cba37ca2c50d415a01fb9b7f0976f597863ac779e2fafa6"
+  },
+  {
+   "file": "speech/reed_english_us__is_the_power_off.wav",
+   "voice": "Reed (English (US))",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "1aee7381a477d336ee9da99e2112fb2de28f910e6b83d78449b88c929d8ed9df"
+  },
+  {
+   "file": "speech/reed_english_us__the_previous_inspection_was_yesterday.wav",
+   "voice": "Reed (English (US))",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "8425284a4fc5906d698e5ef5f6a233331a06a71d4ac12785b278667e0f386093"
+  },
+  {
+   "file": "speech/reed_english_us__hello_how_are_you.wav",
+   "voice": "Reed (English (US))",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "c2a8a2806db3cc98f731a7c60b9a23f22d3af1712e5fd911a8ada5861e699bf2"
+  },
+  {
+   "file": "speech/reed_english_us__I_think_it_is_on_the_left.wav",
+   "voice": "Reed (English (US))",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "871d18be8712adef1f2385e211c4bcc6a4188bbc55cfc4be02c1385280209154"
+  },
+  {
+   "file": "speech/reed_english_us__nest.wav",
+   "voice": "Reed (English (US))",
+   "text": "nest",
+   "expected": null,
+   "sha256": "a9e8885c56d0362c4c505767d608e4a421983ddbc4a147fc51cdbd95c0037c3f"
+  },
+  {
+   "file": "speech/reed_english_us__repair.wav",
+   "voice": "Reed (English (US))",
+   "text": "repair",
+   "expected": null,
+   "sha256": "e677f995e209b9d38e2d0828940bb9c724dc3a8af2e0cb33009ec0b6859be1f4"
+  },
+  {
+   "file": "speech/reed_english_us__photo.wav",
+   "voice": "Reed (English (US))",
+   "text": "photo",
+   "expected": null,
+   "sha256": "964ffeee1e885dcb6b9e5fdf40f5b6f9f9dfdbb30367f85187bb6497d705378a"
+  },
+  {
+   "file": "speech/eddy_english_us__next_step.wav",
+   "voice": "Eddy (English (US))",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "4ccf5cd9b82f38f842207250dfb0d9b847b850b64b7b47dbbd9e947e42554e48"
+  },
+  {
+   "file": "speech/eddy_english_us__next.wav",
+   "voice": "Eddy (English (US))",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "9ac2134bd2e596efd493b699c619d53b83cab31b293260267fdd8d5e8ab713cf"
+  },
+  {
+   "file": "speech/eddy_english_us__previous_step.wav",
+   "voice": "Eddy (English (US))",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "b7822cf7887392659aa132b588268d5a498d57b1daecdbe9f137b61e69126090"
+  },
+  {
+   "file": "speech/eddy_english_us__go_back.wav",
+   "voice": "Eddy (English (US))",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "ecd0e2436a5f734613916f8c134850b1cb6fedda16d7a7dcc61c068063d4e0cd"
+  },
+  {
+   "file": "speech/eddy_english_us__confirm_step.wav",
+   "voice": "Eddy (English (US))",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "fc7a38a2fa680f9690e232889c4de87cf6b5ad5f8e8b719e9e17dc308b83dd44"
+  },
+  {
+   "file": "speech/eddy_english_us__confirm.wav",
+   "voice": "Eddy (English (US))",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "5fdaf181913b45bedbe99677bd7f6fefe16d30674758124345f0e28c8b192de6"
+  },
+  {
+   "file": "speech/eddy_english_us__take_photo.wav",
+   "voice": "Eddy (English (US))",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "76bdc776035858a1dae23fc147a32e082b0b54baca4f103f78aa39476e2aa58e"
+  },
+  {
+   "file": "speech/eddy_english_us__repeat_step.wav",
+   "voice": "Eddy (English (US))",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "f5125b38a44e21430f9a1ba13105d5d06da72633d74dce7d891327556100d73f"
+  },
+  {
+   "file": "speech/eddy_english_us__repeat.wav",
+   "voice": "Eddy (English (US))",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "9aa7c425e14ea4c403bbb69c7c6db9f48c40a7710947910967bc9697b62c67ac"
+  },
+  {
+   "file": "speech/eddy_english_us__validation_on.wav",
+   "voice": "Eddy (English (US))",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "8a190cf6e29db3ba081569b89898b682938c1e8cc4124953cc3d5d8cef3c0452"
+  },
+  {
+   "file": "speech/eddy_english_us__validation_off.wav",
+   "voice": "Eddy (English (US))",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "0437e3b167c258f30fbdaa577dc23d172bc23832aa209623c223da8febe4dba2"
+  },
+  {
+   "file": "speech/eddy_english_us__filter_on.wav",
+   "voice": "Eddy (English (US))",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "b435f4eb243940183ba84932c3e0e08e0f84ecd56a28b9e3ebadf505e376e9bd"
+  },
+  {
+   "file": "speech/eddy_english_us__filter_off.wav",
+   "voice": "Eddy (English (US))",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "847f7c4ba4bdd546f6f265c11167a95e836c3a8a268a51c3c1e3634d1402b066"
+  },
+  {
+   "file": "speech/eddy_english_us__the_next_train_is_late.wav",
+   "voice": "Eddy (English (US))",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "956484a13fab6cb57ce3801792f0174f2999842a4a37fac3788faf824e48576c"
+  },
+  {
+   "file": "speech/eddy_english_us__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Eddy (English (US))",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "5f2dd7cdaa5a0c96276893b2be8009a082c62807bb849f3363b601734dabf226"
+  },
+  {
+   "file": "speech/eddy_english_us__can_you_repeat_that_please.wav",
+   "voice": "Eddy (English (US))",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "1922f20566900c99f10f0d85c15e489d32e675aa92f739e3c991a4806619bb51"
+  },
+  {
+   "file": "speech/eddy_english_us__we_will_take_a_photo_later.wav",
+   "voice": "Eddy (English (US))",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "248c8c0696b23c2e1f8a7a77dc5950875a89218a6209256269e4caeab9d4e141"
+  },
+  {
+   "file": "speech/eddy_english_us__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Eddy (English (US))",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "eb60f601c20ae4a2695508bf1664e47c4049147a9e651f30300d109d1697601b"
+  },
+  {
+   "file": "speech/eddy_english_us__the_filter_is_clean.wav",
+   "voice": "Eddy (English (US))",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "c39529fc31cad6cc27c6f078764be33022b1bb99254f8ccc807d9a9e6b23db5f"
+  },
+  {
+   "file": "speech/eddy_english_us__turn_the_validation_off_later.wav",
+   "voice": "Eddy (English (US))",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "c557394ef814168214d1f7a11f9101032d918de8132d716f81df1bc941a92fce"
+  },
+  {
+   "file": "speech/eddy_english_us__next_week_we_change_the_brushes.wav",
+   "voice": "Eddy (English (US))",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "da69a449769cf91ce0876f77e8206f2546100c13c84dec7ac232c55c92e8aca6"
+  },
+  {
+   "file": "speech/eddy_english_us__check_the_pantograph_brushes.wav",
+   "voice": "Eddy (English (US))",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "bfe432317ab7776087acace854e41eb2e090155225e264f1a2d92fd4be7b03cd"
+  },
+  {
+   "file": "speech/eddy_english_us__the_ground_connector_looks_fine.wav",
+   "voice": "Eddy (English (US))",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "3911e9d92b13e80c3fbcbd5fd0fe3282afeaf0d0d9046c5ff32cae7ede1426e2"
+  },
+  {
+   "file": "speech/eddy_english_us__step_on_the_ladder_carefully.wav",
+   "voice": "Eddy (English (US))",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "88a87baa156f0ad657a40f72cb8956cad54d939e6fc7c5f296948dae536d59a2"
+  },
+  {
+   "file": "speech/eddy_english_us__is_the_power_off.wav",
+   "voice": "Eddy (English (US))",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "f39b7baa0a0af19066ccf851b80c440e0f363af96da1943f0106c57ec7b76610"
+  },
+  {
+   "file": "speech/eddy_english_us__the_previous_inspection_was_yesterday.wav",
+   "voice": "Eddy (English (US))",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "35cf6c7a11a0b30d571bb923b4d11e4ef93ca97034ea5955bb8e55e707df1b5a"
+  },
+  {
+   "file": "speech/eddy_english_us__hello_how_are_you.wav",
+   "voice": "Eddy (English (US))",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "56b39ffe741d8c35a824da76d35fa06db386c39994ecf67ac49299db84cf0193"
+  },
+  {
+   "file": "speech/eddy_english_us__I_think_it_is_on_the_left.wav",
+   "voice": "Eddy (English (US))",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "0c40c9820cdef6b171b87fbb8a580175561c6a9d962168085b9bc4204694bc9e"
+  },
+  {
+   "file": "speech/eddy_english_us__nest.wav",
+   "voice": "Eddy (English (US))",
+   "text": "nest",
+   "expected": null,
+   "sha256": "0c8f7b4ece1a2dd6fffa2494d9dafee32a10e2ffaec52d47a71ccc658b9c365e"
+  },
+  {
+   "file": "speech/eddy_english_us__repair.wav",
+   "voice": "Eddy (English (US))",
+   "text": "repair",
+   "expected": null,
+   "sha256": "9184851d5e003a6f6221782781ffe6d045ab15c4af1a31fd1aa2460fac37c9ab"
+  },
+  {
+   "file": "speech/eddy_english_us__photo.wav",
+   "voice": "Eddy (English (US))",
+   "text": "photo",
+   "expected": null,
+   "sha256": "b52db4c07698b7a31f41c4866f9855bb5e44f2e1f0bb176f913675d0d7cc65cb"
+  },
+  {
+   "file": "speech/daniel__next_step.wav",
+   "voice": "Daniel",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "2b7308b77b87b4cefed5f07e22a230f0c92b629fa03f9cd5496ef19aa3b97ad8"
+  },
+  {
+   "file": "speech/daniel__next.wav",
+   "voice": "Daniel",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "48de7dc2b23dfc6d7056d1cd479f1e35c8a908aa2476f233202c16944cf339df"
+  },
+  {
+   "file": "speech/daniel__previous_step.wav",
+   "voice": "Daniel",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "14e36a85465a1c92644c77efed7ef723f28202dfc9be7071edd66e20ef2233a5"
+  },
+  {
+   "file": "speech/daniel__go_back.wav",
+   "voice": "Daniel",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "b8edecc9896a5f5613b3ac1e7e8bf1fa3ad42be341c95b6b3e9cbe6ea598bcf4"
+  },
+  {
+   "file": "speech/daniel__confirm_step.wav",
+   "voice": "Daniel",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "72eae2e0c2863d02728c1af620a872aff060b5e2951cb3acb083aeca59080b12"
+  },
+  {
+   "file": "speech/daniel__confirm.wav",
+   "voice": "Daniel",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "e19c58e6ee6a43f0b5dbc28fb512cbf68eb210519bdd6851f48246a8f094c283"
+  },
+  {
+   "file": "speech/daniel__take_photo.wav",
+   "voice": "Daniel",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "8b890e81d78733a8a9aafefb04390e8f63c7f34a10d010b28a2625945f916fef"
+  },
+  {
+   "file": "speech/daniel__repeat_step.wav",
+   "voice": "Daniel",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "ac8621f8fb2ee57eae049484d29664f3002b4b4020f394da3604660a4cfe630f"
+  },
+  {
+   "file": "speech/daniel__repeat.wav",
+   "voice": "Daniel",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "12818a28f81508707637df1c2f2011fd86fcf9e629a6d6f6e315fc05addef272"
+  },
+  {
+   "file": "speech/daniel__validation_on.wav",
+   "voice": "Daniel",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "c12526d856b72ae7f20d8ccb38a18b293e590a89f110689cea18321f66749046"
+  },
+  {
+   "file": "speech/daniel__validation_off.wav",
+   "voice": "Daniel",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "04d1f2aaf02958f2940061d9870e11899a2e0915b1da852001315fba46029d21"
+  },
+  {
+   "file": "speech/daniel__filter_on.wav",
+   "voice": "Daniel",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "1dc8ec4e7afb25d924e442cb2ffa0fcbfb80344804304fd93cd44a667a5eef60"
+  },
+  {
+   "file": "speech/daniel__filter_off.wav",
+   "voice": "Daniel",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "876c37f06ce280e5dcc5bfdea945600e0f3704d3ad58cdba2782c1e82b80e7dc"
+  },
+  {
+   "file": "speech/daniel__the_next_train_is_late.wav",
+   "voice": "Daniel",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "dd954f55618ae43ad2b5a9552eac72fdea21ac0ad71ea3e13129302b8644cc9a"
+  },
+  {
+   "file": "speech/daniel__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Daniel",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "490e67379f68cc3833e4818703a461044176d78f1b11a713734c1ee6e378a10b"
+  },
+  {
+   "file": "speech/daniel__can_you_repeat_that_please.wav",
+   "voice": "Daniel",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "c1f2bb50dac83da1ec7f8a9d074af6698a9000d998bb3ac238563c19d032d112"
+  },
+  {
+   "file": "speech/daniel__we_will_take_a_photo_later.wav",
+   "voice": "Daniel",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "9f5a81095bcbdf2c24933cc6c3b30b9dbf0f2b3556842f4864ce17c527a8409a"
+  },
+  {
+   "file": "speech/daniel__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Daniel",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "655269c3f44074c2408c682b1219277f9f83b2ed9e12a0965dbe8b1017024882"
+  },
+  {
+   "file": "speech/daniel__the_filter_is_clean.wav",
+   "voice": "Daniel",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "0ffbda39811d31c81071a9d7d846ce944a2b5da0ad96a6095907e2d2d10f0ece"
+  },
+  {
+   "file": "speech/daniel__turn_the_validation_off_later.wav",
+   "voice": "Daniel",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "74c1b57d7951c86262f4fb94c8c0a401b63fd551b1539d4541d1f7059758f04d"
+  },
+  {
+   "file": "speech/daniel__next_week_we_change_the_brushes.wav",
+   "voice": "Daniel",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "70a56997d761c009c7158a64caba5c86a052f8c223fb30a1ffd53414971c1cc9"
+  },
+  {
+   "file": "speech/daniel__check_the_pantograph_brushes.wav",
+   "voice": "Daniel",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "1f24736c58990d95236f5641d42541cc5956a6f0b722bf19aa41f7e31bbb3b23"
+  },
+  {
+   "file": "speech/daniel__the_ground_connector_looks_fine.wav",
+   "voice": "Daniel",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "7d1e7d1845bf822802562c0ee546c1f2ccb611f4079ca36e4ed5c6cccc29720d"
+  },
+  {
+   "file": "speech/daniel__step_on_the_ladder_carefully.wav",
+   "voice": "Daniel",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "d25d7b9711521c78931e2fad4f8f18bb24d7f8e0131091720eca199748054b0f"
+  },
+  {
+   "file": "speech/daniel__is_the_power_off.wav",
+   "voice": "Daniel",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "ce25192fad05cf8ffa592f8002d2cb2c8c860a86f09d6955764d56e904eec481"
+  },
+  {
+   "file": "speech/daniel__the_previous_inspection_was_yesterday.wav",
+   "voice": "Daniel",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "a28aeee308c1d10ea8b7065c937aa7c2ce4275fc276681f3b9fe47c337caef76"
+  },
+  {
+   "file": "speech/daniel__hello_how_are_you.wav",
+   "voice": "Daniel",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "f9c37045f513b1573abbefdd26583c1172326bad9e4779443272ef0a4171d982"
+  },
+  {
+   "file": "speech/daniel__I_think_it_is_on_the_left.wav",
+   "voice": "Daniel",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "80341456b124bfdfe7eda658512b461036fab4c63e45be8fff2f1060118e9ed9"
+  },
+  {
+   "file": "speech/daniel__nest.wav",
+   "voice": "Daniel",
+   "text": "nest",
+   "expected": null,
+   "sha256": "6c747c0d42b40087c44fe80d3518fd09ceab1c9ecf6d6220524f0e5ae2ad4156"
+  },
+  {
+   "file": "speech/daniel__repair.wav",
+   "voice": "Daniel",
+   "text": "repair",
+   "expected": null,
+   "sha256": "e0e05aac0164bc1f156d37d28c055ded7a0d160bdf6c924ce43e91e069c6fef2"
+  },
+  {
+   "file": "speech/daniel__photo.wav",
+   "voice": "Daniel",
+   "text": "photo",
+   "expected": null,
+   "sha256": "4fb85413e5d9ac85b511f9ee51a4e455a7f32c87081373a067ebc52055656280"
+  },
+  {
+   "file": "speech/flo_english_uk__next_step.wav",
+   "voice": "Flo (English (UK))",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "9e51d60fada85ad9b04ea78bfefdf3669bc3562579938bf698b08977b7320776"
+  },
+  {
+   "file": "speech/flo_english_uk__next.wav",
+   "voice": "Flo (English (UK))",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "9e2e8a5a2d1c824acee024966a33214b9e120e84b41e0796e2fc795170512053"
+  },
+  {
+   "file": "speech/flo_english_uk__previous_step.wav",
+   "voice": "Flo (English (UK))",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "3cf114759dce30ab869f32a4805ae95837327764a68cad147e9c0d22b4a7df4f"
+  },
+  {
+   "file": "speech/flo_english_uk__go_back.wav",
+   "voice": "Flo (English (UK))",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "3d1b26335bde55112f23cf83730fef25fca7bea263476b67c7aa399013d316c0"
+  },
+  {
+   "file": "speech/flo_english_uk__confirm_step.wav",
+   "voice": "Flo (English (UK))",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "f33569e028055c5ffb8566845251891af22e691f49735079ae7538cb06879151"
+  },
+  {
+   "file": "speech/flo_english_uk__confirm.wav",
+   "voice": "Flo (English (UK))",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "5cb76b3674f3b94af7065fee9117320458249f63dc1f79749cbd9a604ccc1621"
+  },
+  {
+   "file": "speech/flo_english_uk__take_photo.wav",
+   "voice": "Flo (English (UK))",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "f67f460c557eb53e44491280da7acb65c045a68fbeac82cf04698a97bbff704a"
+  },
+  {
+   "file": "speech/flo_english_uk__repeat_step.wav",
+   "voice": "Flo (English (UK))",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "16fd5b482fe3d0d6287a2971554124c1456472c32997a1b4ff2ba59838e7e244"
+  },
+  {
+   "file": "speech/flo_english_uk__repeat.wav",
+   "voice": "Flo (English (UK))",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "dbd0e7b44848eba86b98d6e2639ddf14cc6c1397e23badb20169d3f4e1a49b42"
+  },
+  {
+   "file": "speech/flo_english_uk__validation_on.wav",
+   "voice": "Flo (English (UK))",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "065160fe97f7dd7739814aa37d1d23d729e57e2b42a3bd41ce264ff6dff070dc"
+  },
+  {
+   "file": "speech/flo_english_uk__validation_off.wav",
+   "voice": "Flo (English (UK))",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "807f4c2a45bcec4567f381fbc070e144131c8424bcfb9900934214af7b76cbb4"
+  },
+  {
+   "file": "speech/flo_english_uk__filter_on.wav",
+   "voice": "Flo (English (UK))",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "0049339fe4092871168e753addf275e9972cc9d20fbe398931b844eb31b54f4e"
+  },
+  {
+   "file": "speech/flo_english_uk__filter_off.wav",
+   "voice": "Flo (English (UK))",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "41f351b826467542b5a3aad9a8a31e0e522821b73360730e9aff3744fb1704b0"
+  },
+  {
+   "file": "speech/flo_english_uk__the_next_train_is_late.wav",
+   "voice": "Flo (English (UK))",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "8dbc11f917b0da4a98146a9bcb869837c0759b6ee4758ea57eff2c0672894605"
+  },
+  {
+   "file": "speech/flo_english_uk__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Flo (English (UK))",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "7592e5cd14b2ff3fdd09a80c0ab18d87bec450cac2d6753e99b2b0be057332b9"
+  },
+  {
+   "file": "speech/flo_english_uk__can_you_repeat_that_please.wav",
+   "voice": "Flo (English (UK))",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "f4d82835aaf8f3dfcd2ab6d0a22527530a6c5dd2e76b83f883174f204e4bbb6d"
+  },
+  {
+   "file": "speech/flo_english_uk__we_will_take_a_photo_later.wav",
+   "voice": "Flo (English (UK))",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "0e7b8b387b6e39cce5bcf3c2c0fec17e641aa8211f63b199fbcd488462fd3a9b"
+  },
+  {
+   "file": "speech/flo_english_uk__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Flo (English (UK))",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "b4c93d2a9f0e5a5e0bc46014c90b3b75d24104300d337fcc2c84dd7f9271dc1a"
+  },
+  {
+   "file": "speech/flo_english_uk__the_filter_is_clean.wav",
+   "voice": "Flo (English (UK))",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "b4a89a082ee82d3f7af88d51bb9ccf2aa9a0b425ae010a821adc5b57fe5a26cd"
+  },
+  {
+   "file": "speech/flo_english_uk__turn_the_validation_off_later.wav",
+   "voice": "Flo (English (UK))",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "c014716ade3c010177ad16b9c97ce1b17befff4a6f9a4f215faf26ce5f50ac76"
+  },
+  {
+   "file": "speech/flo_english_uk__next_week_we_change_the_brushes.wav",
+   "voice": "Flo (English (UK))",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "8e1fbfc0b9a3e3fc4e15dac2e483c8d62f807837b578c1256ba5d43bddbcad15"
+  },
+  {
+   "file": "speech/flo_english_uk__check_the_pantograph_brushes.wav",
+   "voice": "Flo (English (UK))",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "42d7a9234b7098742b5fbaa7fddf769afe3af0e77d3ddf6411d26ac664383cf0"
+  },
+  {
+   "file": "speech/flo_english_uk__the_ground_connector_looks_fine.wav",
+   "voice": "Flo (English (UK))",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "6e7a09c8ee5ed0111300591686521bd18f0699c9bc4487404077e1d16653543c"
+  },
+  {
+   "file": "speech/flo_english_uk__step_on_the_ladder_carefully.wav",
+   "voice": "Flo (English (UK))",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "eac10739531a3788d6116a508ceaf259d733b68f69d88409f2b0e8a856aa5f05"
+  },
+  {
+   "file": "speech/flo_english_uk__is_the_power_off.wav",
+   "voice": "Flo (English (UK))",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "5572905d79fa5f471c5aa3e522b16344c5e5e63dd7ffa8e0b679667feab3e521"
+  },
+  {
+   "file": "speech/flo_english_uk__the_previous_inspection_was_yesterday.wav",
+   "voice": "Flo (English (UK))",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "ad8265ae8e238e7633c3b6a51043d358d4dab4f090af874b101241b4def80952"
+  },
+  {
+   "file": "speech/flo_english_uk__hello_how_are_you.wav",
+   "voice": "Flo (English (UK))",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "679e2d670e01276a41899d47262ba0d55507d43eb7365cc1b0a37fd1b8493d32"
+  },
+  {
+   "file": "speech/flo_english_uk__I_think_it_is_on_the_left.wav",
+   "voice": "Flo (English (UK))",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "13a9c7e58dfbe55fbbd599a6a82e0b3b5a1c01f63bff99a64c5c289b8065c2e5"
+  },
+  {
+   "file": "speech/flo_english_uk__nest.wav",
+   "voice": "Flo (English (UK))",
+   "text": "nest",
+   "expected": null,
+   "sha256": "6e2abd0d7c679b16e76aa9fd24d797340a071de10c79bac7bb96b6f8ffd41c40"
+  },
+  {
+   "file": "speech/flo_english_uk__repair.wav",
+   "voice": "Flo (English (UK))",
+   "text": "repair",
+   "expected": null,
+   "sha256": "67933f4c4279ece02fd1e660685803cfdf13f8e858bd91cc8a02412a7795a333"
+  },
+  {
+   "file": "speech/flo_english_uk__photo.wav",
+   "voice": "Flo (English (UK))",
+   "text": "photo",
+   "expected": null,
+   "sha256": "71843e20f63665c19d43a1d356e75330f9b2ef09f63104fd1eff735a85d8be9d"
+  },
+  {
+   "file": "speech/shelley_english_uk__next_step.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "0e1a68113b1bd12e393437acf175cd62c9e9286a3e81664cfc2f8d28852aba3a"
+  },
+  {
+   "file": "speech/shelley_english_uk__next.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "6c2e855c018676e0eb4a273560f7de63908b4396f6b6d5bf624b4f06688b6186"
+  },
+  {
+   "file": "speech/shelley_english_uk__previous_step.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "a1bc77d53c4f528ec20307fa6ce65950aba83d3a154f2d20e77405cab8d46e0a"
+  },
+  {
+   "file": "speech/shelley_english_uk__go_back.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "c0a2c9a0bd65f74e5d30a498c6480f4cad7b4f6a610bab1a40f5079eaee53443"
+  },
+  {
+   "file": "speech/shelley_english_uk__confirm_step.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "8e16c5fa466c18fbc65b85fa4ff28a5b6414d252fd73bc40979ae54ed4723df7"
+  },
+  {
+   "file": "speech/shelley_english_uk__confirm.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "309a62e80897e0ce5043723b97459a92e42c2cb405f81293c638ce01e8adeb67"
+  },
+  {
+   "file": "speech/shelley_english_uk__take_photo.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "8520e6040b654ccdece2aa156f792b8dbcda120f50fd5a396c84c022a6d81ff2"
+  },
+  {
+   "file": "speech/shelley_english_uk__repeat_step.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "82eae9044e8e9d2ce13ea87a5884671b02ed06f77d2d0165bf9d5e33c3ad7aad"
+  },
+  {
+   "file": "speech/shelley_english_uk__repeat.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "614aaa3ac4a20b08c813ed565514024ebe045150edf062d66a1f428ae3e34897"
+  },
+  {
+   "file": "speech/shelley_english_uk__validation_on.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "3ac803158ca4ca782634b15ce5a9a3609a0c745886d1a8d72cb754cee73a7b09"
+  },
+  {
+   "file": "speech/shelley_english_uk__validation_off.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "5601ab602fde5efcb87841be1ea5825be9c5e52157b1850394b4e482230c0507"
+  },
+  {
+   "file": "speech/shelley_english_uk__filter_on.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "4c1c60de0af4191f812a934b90b47aaafb4a92e0b510ebf96dc5c2b4034f6812"
+  },
+  {
+   "file": "speech/shelley_english_uk__filter_off.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "dfd972a77d8fb53a1e6386c2a02b4f54251586b9f50730e5ab55bc32ceb837c5"
+  },
+  {
+   "file": "speech/shelley_english_uk__the_next_train_is_late.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "352295b309a5468d7e831f08b2222db22b3764ed51dd87068c906ae4de43e514"
+  },
+  {
+   "file": "speech/shelley_english_uk__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "6c912d26eb1010fd36d83f65370c1d2ec4a2c37bd34cbd1342cca3e614d244c2"
+  },
+  {
+   "file": "speech/shelley_english_uk__can_you_repeat_that_please.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "5824ae5db795e65df84ccccdec58a6b301861b0b0fb4fee729293193538a6006"
+  },
+  {
+   "file": "speech/shelley_english_uk__we_will_take_a_photo_later.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "f67acab89dd0626f74990bd4589fbf199594848ed3d18d7361ca0fb926a44dda"
+  },
+  {
+   "file": "speech/shelley_english_uk__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "298e068b7d7b9037f3338496fcf6568d0aace40de35c584247927199f98a1354"
+  },
+  {
+   "file": "speech/shelley_english_uk__the_filter_is_clean.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "5d6d04f1fb9c862e4f4b84629bc138e6cf3e01c93552d997a2fabf3ba6ae3ef4"
+  },
+  {
+   "file": "speech/shelley_english_uk__turn_the_validation_off_later.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "63534835a9ffdcc7c48d8cebf081742eabfab2cb7dfaeac0897031c320bed3fb"
+  },
+  {
+   "file": "speech/shelley_english_uk__next_week_we_change_the_brushes.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "dc593039e97054c31cbbfc458fabe6adcbc1896309201acd32c663a0125c2724"
+  },
+  {
+   "file": "speech/shelley_english_uk__check_the_pantograph_brushes.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "2a0ad91868b4bbcc79f4727932ae8ec27f98502e71ef31f74011aea11b7143f3"
+  },
+  {
+   "file": "speech/shelley_english_uk__the_ground_connector_looks_fine.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "971d59b49e792b894b29db7ac9fdf8a70384587697814192a2ef58a73873c6e9"
+  },
+  {
+   "file": "speech/shelley_english_uk__step_on_the_ladder_carefully.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "31f7b1e0bdaec38f113358adc087abf5b8a07c679beffe1cede526b256e20db4"
+  },
+  {
+   "file": "speech/shelley_english_uk__is_the_power_off.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "839222b3fc256bf61f4d55ab92bd48d97089916cfc3fc4a3ced33708009fe6a7"
+  },
+  {
+   "file": "speech/shelley_english_uk__the_previous_inspection_was_yesterday.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "9bec650da40ecd285f8467334e0fc56ab4a5020a00fd0edfba5cb2d5a6b7bded"
+  },
+  {
+   "file": "speech/shelley_english_uk__hello_how_are_you.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "b7d431763284e509aea0ae794603ee5699a78f4f028f02f8c950155d10e02e97"
+  },
+  {
+   "file": "speech/shelley_english_uk__I_think_it_is_on_the_left.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "37b2c5998eab35a4ffa8a8ce58dd9498be122a2f5a3643a4b968878f32bc98f4"
+  },
+  {
+   "file": "speech/shelley_english_uk__nest.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "nest",
+   "expected": null,
+   "sha256": "1cbdb5efe19dc58fccc490b3c01d4de59d727f0ac084a0a44334db2830eae069"
+  },
+  {
+   "file": "speech/shelley_english_uk__repair.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "repair",
+   "expected": null,
+   "sha256": "6788d70ee48d5e0359cd3ad6ef816e2aac17dbf4f120fac124a9bc1846b1a1dc"
+  },
+  {
+   "file": "speech/shelley_english_uk__photo.wav",
+   "voice": "Shelley (English (UK))",
+   "text": "photo",
+   "expected": null,
+   "sha256": "c4794e7575e3fbd0d1f5fd162297a36becf07af8a2696284292a20e3bb03d87d"
+  },
+  {
+   "file": "speech/karen__next_step.wav",
+   "voice": "Karen",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "dbb013dcaf43e4de663490099d00be8c80883288edb7b8aba573f2ff759645ff"
+  },
+  {
+   "file": "speech/karen__next.wav",
+   "voice": "Karen",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "9f03d0f850576719df44812ed47d6b2270b5e4d94a8ee11499198a920e9d2820"
+  },
+  {
+   "file": "speech/karen__previous_step.wav",
+   "voice": "Karen",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "37d03110708096db9392afaf768a031ad7a23bdbd9f49a797805b246a9306709"
+  },
+  {
+   "file": "speech/karen__go_back.wav",
+   "voice": "Karen",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "42b4e8c2d16e0275cf65c71c3b0c3521c3a6a652edb3ba734a4b3685b9a0bcd4"
+  },
+  {
+   "file": "speech/karen__confirm_step.wav",
+   "voice": "Karen",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "f293a3d6016058579e2b275e149c3ae91d8a9bfad16cf5e956f37560e63319c0"
+  },
+  {
+   "file": "speech/karen__confirm.wav",
+   "voice": "Karen",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "282b0401a46bc4c15cc95eceec9806ea6c00419b935b9c7182d1b23977de114c"
+  },
+  {
+   "file": "speech/karen__take_photo.wav",
+   "voice": "Karen",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "b879c8e1313dfef603c6e4db3dd3dd7191e2a2cab575a2d2838be559600ea2f0"
+  },
+  {
+   "file": "speech/karen__repeat_step.wav",
+   "voice": "Karen",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "ed33d9987753b31111c3fa96a062fabb02b4cf04c6dd293b33cd4e41356c98f5"
+  },
+  {
+   "file": "speech/karen__repeat.wav",
+   "voice": "Karen",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "76b2c017bda56d5d7eb55abe59131f2e434d805532095942aed01636dd3012da"
+  },
+  {
+   "file": "speech/karen__validation_on.wav",
+   "voice": "Karen",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "4c525b94921780799941aaacd07ec3811f4ebd48c2b43ee72f82689a2c2e2213"
+  },
+  {
+   "file": "speech/karen__validation_off.wav",
+   "voice": "Karen",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "5e9b5a65e2e8754da9b69d2b4855eb6aa2589a69ab5de053749901838105df13"
+  },
+  {
+   "file": "speech/karen__filter_on.wav",
+   "voice": "Karen",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "2c638efe870eb94f112da62ce21f28d533daeb0a0e746e5971ed9be29c3c56c0"
+  },
+  {
+   "file": "speech/karen__filter_off.wav",
+   "voice": "Karen",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "719bbbbf823bb019380a56b7ddc59745dbee53105deb02e4984ddbcc4725de47"
+  },
+  {
+   "file": "speech/karen__the_next_train_is_late.wav",
+   "voice": "Karen",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "158e8f663dc3637d1a683e087fa963714c0e5c2a78228d2356279df9a5454f82"
+  },
+  {
+   "file": "speech/karen__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Karen",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "391520c69cb635797b73c609a8980f9e95e45951c8529f2b4d6e3463b1148723"
+  },
+  {
+   "file": "speech/karen__can_you_repeat_that_please.wav",
+   "voice": "Karen",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "84be82902119bcdde69356c20e8e51591a9aa249a2880bf108372bd5b1c35363"
+  },
+  {
+   "file": "speech/karen__we_will_take_a_photo_later.wav",
+   "voice": "Karen",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "a3447c2217333f21297b1cc7c976315d1fcace27748d0f2d75796efcc09e5a5c"
+  },
+  {
+   "file": "speech/karen__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Karen",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "e0399bf98a1a99686bccd1019a7120b1979f15e5fd1801eb3b9620fca564b3cd"
+  },
+  {
+   "file": "speech/karen__the_filter_is_clean.wav",
+   "voice": "Karen",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "29c99c950dea53020c45002b1838c51d6c09a2babcfee3f168b111e92aeb1a1c"
+  },
+  {
+   "file": "speech/karen__turn_the_validation_off_later.wav",
+   "voice": "Karen",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "4200033a72a67ba507b032104bb4ee475debc2770b6c718b9fee8de756a8e56b"
+  },
+  {
+   "file": "speech/karen__next_week_we_change_the_brushes.wav",
+   "voice": "Karen",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "f6a054327254b367e323c6a2e422f8895787ac54cbb97d1eafdb6dd647459f28"
+  },
+  {
+   "file": "speech/karen__check_the_pantograph_brushes.wav",
+   "voice": "Karen",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "889b3466de00da1c16e6423f00cadab63e56a4f55f21817e3a3ceb658130743b"
+  },
+  {
+   "file": "speech/karen__the_ground_connector_looks_fine.wav",
+   "voice": "Karen",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "4f58f1f3c1df5894747dc65b5d03fb6b56fd98b56e564df4870e36cb23568fa0"
+  },
+  {
+   "file": "speech/karen__step_on_the_ladder_carefully.wav",
+   "voice": "Karen",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "34200f6d7382f46269a7d2bee5228bbf849b9b484e328f9ef7c3d50bc440c777"
+  },
+  {
+   "file": "speech/karen__is_the_power_off.wav",
+   "voice": "Karen",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "40d13d351225e58cd2877c05a5e0777421ef382ecaa8a043d4b5f85db852f866"
+  },
+  {
+   "file": "speech/karen__the_previous_inspection_was_yesterday.wav",
+   "voice": "Karen",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "d3dd46bfcebfca370caa9c7569e7f34756df4b2e0b60ab4194775b75e638a86d"
+  },
+  {
+   "file": "speech/karen__hello_how_are_you.wav",
+   "voice": "Karen",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "206309a94daf94c3d4657f2152d714c885559d561ede195a81125b6e4724ae2c"
+  },
+  {
+   "file": "speech/karen__I_think_it_is_on_the_left.wav",
+   "voice": "Karen",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "2cfb3e326310181f951bd0e81d5dc6adebe32a09168e125b069fc2aadd99005d"
+  },
+  {
+   "file": "speech/karen__nest.wav",
+   "voice": "Karen",
+   "text": "nest",
+   "expected": null,
+   "sha256": "d2a95bdb56f13226a94a241b9363a6346fd1a6b99d6f53f7fd7131454a0e51b5"
+  },
+  {
+   "file": "speech/karen__repair.wav",
+   "voice": "Karen",
+   "text": "repair",
+   "expected": null,
+   "sha256": "9409ac66319655e5342d266d02af2a18034d7d30821a58a2773dfde5188e96ba"
+  },
+  {
+   "file": "speech/karen__photo.wav",
+   "voice": "Karen",
+   "text": "photo",
+   "expected": null,
+   "sha256": "ad55a7041c10c01ef3066ff8548e2fee92d40d78da5fa2fdf287c300487cc35c"
+  },
+  {
+   "file": "speech/moira__next_step.wav",
+   "voice": "Moira",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "90d4233025b43ab8398094eafbad7ec620141aac663a7d966526655a5327b123"
+  },
+  {
+   "file": "speech/moira__next.wav",
+   "voice": "Moira",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "dde938dce16aa7e8aaa8a636077fa2b03db5d0e5ce5ec3763b26e4f6b6d46221"
+  },
+  {
+   "file": "speech/moira__previous_step.wav",
+   "voice": "Moira",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "3f432328f8b53bc8660cefc2b2395db4cae7c95f36f8918fdc0b0f33044acf3f"
+  },
+  {
+   "file": "speech/moira__go_back.wav",
+   "voice": "Moira",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "eef4c14c87f13dc7db17bbe6461a9b816f720975339e1c7b600f63ad9b786e29"
+  },
+  {
+   "file": "speech/moira__confirm_step.wav",
+   "voice": "Moira",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "a6a5ed522105c16e901d833a38ec27aaca69d971b0942a87869dbb5225101375"
+  },
+  {
+   "file": "speech/moira__confirm.wav",
+   "voice": "Moira",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "f6019fd06541da65601c6f3e928233442f827992a751074aa82ed0e68020fe03"
+  },
+  {
+   "file": "speech/moira__take_photo.wav",
+   "voice": "Moira",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "962852ff7486408d09a8ee5c8acbd3a98f07790f0ed9ef47a747a771d1fd7e60"
+  },
+  {
+   "file": "speech/moira__repeat_step.wav",
+   "voice": "Moira",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "2e92ac6f7c2b60ee1d4b7be180aee28c8622bc1e09b16465ac0e5392e9e16e31"
+  },
+  {
+   "file": "speech/moira__repeat.wav",
+   "voice": "Moira",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "a20ee2d9bb3727756e34e105ebe8ec7eb67bfb29b7ec698880e3c2d4c3c9455b"
+  },
+  {
+   "file": "speech/moira__validation_on.wav",
+   "voice": "Moira",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "ecc2d869a2fd8b2a4b58604561a3941c7d824aa21790267bd69812ba30bf9c3f"
+  },
+  {
+   "file": "speech/moira__validation_off.wav",
+   "voice": "Moira",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "8417241956becbe67137f39c20f0cefe112f78f6a576ddb93eeb4c9fc5ba03f2"
+  },
+  {
+   "file": "speech/moira__filter_on.wav",
+   "voice": "Moira",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "9fa49be46421ad32ea35f8f8cbf010e0df397b56182304bf33624b39414cdaf9"
+  },
+  {
+   "file": "speech/moira__filter_off.wav",
+   "voice": "Moira",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "65464641c48de2f0f025eada9cb555ec610c62898d4d2d08231f610533d7334c"
+  },
+  {
+   "file": "speech/moira__the_next_train_is_late.wav",
+   "voice": "Moira",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "a62a4602a08f19dd6737a80aa6aa4f259dc0bc4d5d86d3f57d82ee7b7fbc8dc6"
+  },
+  {
+   "file": "speech/moira__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Moira",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "2ceda9d995f75032236f0abd8e54e222cc13af40f648d19573b6982513f5a0f4"
+  },
+  {
+   "file": "speech/moira__can_you_repeat_that_please.wav",
+   "voice": "Moira",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "ac2d2f47c80826ecf410cde5e548edca11c69675dac734a30934e367b6e15b43"
+  },
+  {
+   "file": "speech/moira__we_will_take_a_photo_later.wav",
+   "voice": "Moira",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "f1a60f993f2cb97be2b9ecf0c83311a31caa9d18768f4c045a4aa1c7c6b584e8"
+  },
+  {
+   "file": "speech/moira__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Moira",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "335a61e07d9c33fafc3731d3a51f035fb93e5655c7ec22f8a4bf5a58ac1b6c8a"
+  },
+  {
+   "file": "speech/moira__the_filter_is_clean.wav",
+   "voice": "Moira",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "b0b41b53e510c5be188481a8fd52749ff820c44ade04b819c79abfbb9001adfe"
+  },
+  {
+   "file": "speech/moira__turn_the_validation_off_later.wav",
+   "voice": "Moira",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "efef256f5e6add99fcbf7427f250c4c74c8397ddb7f392398a164cd4f7f7bcd8"
+  },
+  {
+   "file": "speech/moira__next_week_we_change_the_brushes.wav",
+   "voice": "Moira",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "591f3f5439c7c8df640a895aff20b081ca18034b6e63d4bf1674641daeecb2a4"
+  },
+  {
+   "file": "speech/moira__check_the_pantograph_brushes.wav",
+   "voice": "Moira",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "f50bed9994c3f3698a7b0dd17965a2552a7794658b7a8349e3dc141fa61da078"
+  },
+  {
+   "file": "speech/moira__the_ground_connector_looks_fine.wav",
+   "voice": "Moira",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "b667036a0a7ec79157d8399c5a65f4bd63ee50f0ad9cac1012f357d8e5fe0080"
+  },
+  {
+   "file": "speech/moira__step_on_the_ladder_carefully.wav",
+   "voice": "Moira",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "4c12638428442e4ffdb6e95b97431711e288e57ce3b8f9b932cb60b70b75e3f6"
+  },
+  {
+   "file": "speech/moira__is_the_power_off.wav",
+   "voice": "Moira",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "078919577ad7b989eea186a71b7af82805412c8c33d87831ad701f23d905637c"
+  },
+  {
+   "file": "speech/moira__the_previous_inspection_was_yesterday.wav",
+   "voice": "Moira",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "b69c196528cc0e32b5403dbdc124cb2fba8a5a52ee2ded892c86898ace270aa7"
+  },
+  {
+   "file": "speech/moira__hello_how_are_you.wav",
+   "voice": "Moira",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "6e96571e8372c800e62efc8958a2be74abd4e14f2799348afadb3f5d3b92e09d"
+  },
+  {
+   "file": "speech/moira__I_think_it_is_on_the_left.wav",
+   "voice": "Moira",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "1287208e6af78ab881744ad4f95502b026a2864f7eb9a7c492b0c049fdf1d385"
+  },
+  {
+   "file": "speech/moira__nest.wav",
+   "voice": "Moira",
+   "text": "nest",
+   "expected": null,
+   "sha256": "82953a70cd84226d4779a2ab1409e0090daa0b17f9a94a64e5cf38fdae8d250f"
+  },
+  {
+   "file": "speech/moira__repair.wav",
+   "voice": "Moira",
+   "text": "repair",
+   "expected": null,
+   "sha256": "62a2aeed5a80838bf17fac80b8036625f7bb719b005a4c52c4a81ea1badced37"
+  },
+  {
+   "file": "speech/moira__photo.wav",
+   "voice": "Moira",
+   "text": "photo",
+   "expected": null,
+   "sha256": "e55b11dbd8eaba830a8a298c553b13595647153edcb9cce9f26fb049609de0ec"
+  },
+  {
+   "file": "speech/rishi__next_step.wav",
+   "voice": "Rishi",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "125794390c471c973424bd1858cac5c825cf851751b97aed291f35abf363b234"
+  },
+  {
+   "file": "speech/rishi__next.wav",
+   "voice": "Rishi",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "e528196b95e1d96846dad6764d9417469ebb4d1ca4a1672049ccf9a76646500c"
+  },
+  {
+   "file": "speech/rishi__previous_step.wav",
+   "voice": "Rishi",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "0b8e5384c237733de739a977050cb65c9fa61c7dd7368451408b0f2fc7df1406"
+  },
+  {
+   "file": "speech/rishi__go_back.wav",
+   "voice": "Rishi",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "fcae2c752894b26c061e2595608cb314140fb5a586db670115cf1435c55668c0"
+  },
+  {
+   "file": "speech/rishi__confirm_step.wav",
+   "voice": "Rishi",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "8c5ab1a486de3d27c7766606ce77121925c01c4974446de05641d1383ffef244"
+  },
+  {
+   "file": "speech/rishi__confirm.wav",
+   "voice": "Rishi",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "e4ef76e310ba13faa47dc8b0aa9d7f517fc18d69aa19fea29a558a1041ed2ded"
+  },
+  {
+   "file": "speech/rishi__take_photo.wav",
+   "voice": "Rishi",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "c8539b110446a7b6eb314ee4eeaca2dee3dfaceece71f6d840cf000b934460ce"
+  },
+  {
+   "file": "speech/rishi__repeat_step.wav",
+   "voice": "Rishi",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "6056ea10dd03df4f526ee618fe9f61bfc7cfdf7deeeef5071a6d1a00e9118014"
+  },
+  {
+   "file": "speech/rishi__repeat.wav",
+   "voice": "Rishi",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "22620d89aee3f3d53cc08198282102063e1c4841484fdbaa171140cdbea73f3a"
+  },
+  {
+   "file": "speech/rishi__validation_on.wav",
+   "voice": "Rishi",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "b4fe74cc7b63be9c173777a3f005a7af2284a069ddccacfcabbdf565aa655455"
+  },
+  {
+   "file": "speech/rishi__validation_off.wav",
+   "voice": "Rishi",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "d2199d1a7e9c284f0c3c3c286ce1af3acc104c49378c1d507b941e6f29ee00f0"
+  },
+  {
+   "file": "speech/rishi__filter_on.wav",
+   "voice": "Rishi",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "d80925a4800806cab3c7f5df3909388868b69be18553b23604d88e38a641fb04"
+  },
+  {
+   "file": "speech/rishi__filter_off.wav",
+   "voice": "Rishi",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "0d404564410dda96414aae2495866345eea6ed770c3e8ffc40c0f1d0e12d9f95"
+  },
+  {
+   "file": "speech/rishi__the_next_train_is_late.wav",
+   "voice": "Rishi",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "3c65c181683bbb42ecd3778c01464f2b17426e6667969fff1b05e045dc7572e6"
+  },
+  {
+   "file": "speech/rishi__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Rishi",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "75b5fc922550e4a5a6aab937ec2125db0ab630862113878fee98f46281288504"
+  },
+  {
+   "file": "speech/rishi__can_you_repeat_that_please.wav",
+   "voice": "Rishi",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "9ed515853511e5868881a366ec06e81d517e4e4952e429af4c4b25e73f0e1987"
+  },
+  {
+   "file": "speech/rishi__we_will_take_a_photo_later.wav",
+   "voice": "Rishi",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "15c5617d36acca546fede289f75a212f7843991eddddbba44c651788a4181e84"
+  },
+  {
+   "file": "speech/rishi__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Rishi",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "1be4de0451374687a0152a9a3e93a09bf6a71243972287a2cee52073829d9703"
+  },
+  {
+   "file": "speech/rishi__the_filter_is_clean.wav",
+   "voice": "Rishi",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "9a7fb64a0004ce437f2cdd8460260896bc2b99dff6df1cd83301b56bcf27ecc3"
+  },
+  {
+   "file": "speech/rishi__turn_the_validation_off_later.wav",
+   "voice": "Rishi",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "eb7e72c57c72e0a34f223bbb02697fcc77aa4d804eaa2a87cc0cd367c488ad4b"
+  },
+  {
+   "file": "speech/rishi__next_week_we_change_the_brushes.wav",
+   "voice": "Rishi",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "ee88f496803afa56ce753ead04625ad16ba011d17b4601e38c2b30b63b9f4dcf"
+  },
+  {
+   "file": "speech/rishi__check_the_pantograph_brushes.wav",
+   "voice": "Rishi",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "0b4dd4dc029b98759fca3ae3d9a21c94795e84c8347acaca88281f147c54492d"
+  },
+  {
+   "file": "speech/rishi__the_ground_connector_looks_fine.wav",
+   "voice": "Rishi",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "062e0c4fdbba971b2eb374c749e221fc4875b727914e98906f9781efad5ce160"
+  },
+  {
+   "file": "speech/rishi__step_on_the_ladder_carefully.wav",
+   "voice": "Rishi",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "ff8c51608d425c97e07899b55fa0d50db652ef54decd772154313059909125e2"
+  },
+  {
+   "file": "speech/rishi__is_the_power_off.wav",
+   "voice": "Rishi",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "7d8f4191f2d688d7d50527bbf302e1c333804cf3131dd0419d16c6b4c7a825f2"
+  },
+  {
+   "file": "speech/rishi__the_previous_inspection_was_yesterday.wav",
+   "voice": "Rishi",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "c4e9e9d08488992e28c243fd12b7592faef4be6f107a2215ee1314dfec1201dd"
+  },
+  {
+   "file": "speech/rishi__hello_how_are_you.wav",
+   "voice": "Rishi",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "a7b7e4f5f0d627a1d5cdcbd24576f90f8657f145a14b4c16d5fa66f7645dc2cc"
+  },
+  {
+   "file": "speech/rishi__I_think_it_is_on_the_left.wav",
+   "voice": "Rishi",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "160bf6684cc015965b28065df82d2b2d5fa3de995ec797ea00671cdc17b7f8c8"
+  },
+  {
+   "file": "speech/rishi__nest.wav",
+   "voice": "Rishi",
+   "text": "nest",
+   "expected": null,
+   "sha256": "8e668438f0910484be1236398e4f6d0f062f6b1b527c2e7adf1688813f1ccc9d"
+  },
+  {
+   "file": "speech/rishi__repair.wav",
+   "voice": "Rishi",
+   "text": "repair",
+   "expected": null,
+   "sha256": "21d351230a52e21b0fb01288ce5f346b426cafae756b10d6e8bb85932bebb6d3"
+  },
+  {
+   "file": "speech/rishi__photo.wav",
+   "voice": "Rishi",
+   "text": "photo",
+   "expected": null,
+   "sha256": "8bd147098c5b401ba04f0f78d55eae5bb3db95f3cb792d0206d98d3d5aae3a4d"
+  },
+  {
+   "file": "speech/tessa__next_step.wav",
+   "voice": "Tessa",
+   "text": "next step",
+   "expected": "NEXT",
+   "sha256": "fad4b1b5c95692570249090406bf9b99c9914f54ddf493d8f036ed28a700856d"
+  },
+  {
+   "file": "speech/tessa__next.wav",
+   "voice": "Tessa",
+   "text": "next",
+   "expected": "NEXT",
+   "sha256": "d896c6a42e9fdca5e6730b52ecb181a75e1452bbeb09b64b0eb15810ffdc07fe"
+  },
+  {
+   "file": "speech/tessa__previous_step.wav",
+   "voice": "Tessa",
+   "text": "previous step",
+   "expected": "PREVIOUS",
+   "sha256": "5ca2b4a815303b5244fcca04ea4c17037f31cbdc3d31d6fc05b2800e9525bcdc"
+  },
+  {
+   "file": "speech/tessa__go_back.wav",
+   "voice": "Tessa",
+   "text": "go back",
+   "expected": "PREVIOUS",
+   "sha256": "d812f2521d5ac1079abe157f63988fbd19eed230180af7d2b783fe28d7ecc45e"
+  },
+  {
+   "file": "speech/tessa__confirm_step.wav",
+   "voice": "Tessa",
+   "text": "confirm step",
+   "expected": "CONFIRM",
+   "sha256": "51c2e9e8b8d039a076e1738937968fa21b1cf17f8ee6d20b005864e15844be31"
+  },
+  {
+   "file": "speech/tessa__confirm.wav",
+   "voice": "Tessa",
+   "text": "confirm",
+   "expected": "CONFIRM",
+   "sha256": "5c20e614b107722aacef0d596d0b2ed0dd3fd5f83d6153896132f5454ea9500e"
+  },
+  {
+   "file": "speech/tessa__take_photo.wav",
+   "voice": "Tessa",
+   "text": "take photo",
+   "expected": "PHOTO",
+   "sha256": "4f0058818564cad3956844151cd17362d28b648785e32dff3425dd40ee1cb1ed"
+  },
+  {
+   "file": "speech/tessa__repeat_step.wav",
+   "voice": "Tessa",
+   "text": "repeat step",
+   "expected": "REPEAT",
+   "sha256": "a6317936a3555198dea3087e9caa3a815d33a6a4dbc0a7abe9419eb09df2c124"
+  },
+  {
+   "file": "speech/tessa__repeat.wav",
+   "voice": "Tessa",
+   "text": "repeat",
+   "expected": "REPEAT",
+   "sha256": "f3d6d7374042ca591697b1d6d0b190c539a2c547c023c069da430c9a0eb6da93"
+  },
+  {
+   "file": "speech/tessa__validation_on.wav",
+   "voice": "Tessa",
+   "text": "validation on",
+   "expected": "VALIDATION_ON",
+   "sha256": "8d31a84d1ecd958802cc12fd0530b97d83f5051ce3bb46733ef9513f8efee270"
+  },
+  {
+   "file": "speech/tessa__validation_off.wav",
+   "voice": "Tessa",
+   "text": "validation off",
+   "expected": "VALIDATION_OFF",
+   "sha256": "6b393e47405ac90e4febceac8bc319ae25d1d8b43c2bf3c2e705892d1ceb1b86"
+  },
+  {
+   "file": "speech/tessa__filter_on.wav",
+   "voice": "Tessa",
+   "text": "filter on",
+   "expected": "FILTER_ON",
+   "sha256": "b04f276fb9ea47478d03439663051e7e54405a54612c2c74921188ed0340ca3c"
+  },
+  {
+   "file": "speech/tessa__filter_off.wav",
+   "voice": "Tessa",
+   "text": "filter off",
+   "expected": "FILTER_OFF",
+   "sha256": "652f52820c9df6e06414f7a0488768f7ee482ea465744418a7143377bd01555a"
+  },
+  {
+   "file": "speech/tessa__the_next_train_is_late.wav",
+   "voice": "Tessa",
+   "text": "the next train is late",
+   "expected": null,
+   "sha256": "df138f53ef58e246c2a80f4846180ca2dd0e4d18f6c4c77c076d80d97fab2e4d"
+  },
+  {
+   "file": "speech/tessa__please_confirm_the_order_with_the_depot.wav",
+   "voice": "Tessa",
+   "text": "please confirm the order with the depot",
+   "expected": null,
+   "sha256": "3b212bcb2e5a5de1531fe79b1abe91c9a21052b6bf4c071ac75d2a493257d976"
+  },
+  {
+   "file": "speech/tessa__can_you_repeat_that_please.wav",
+   "voice": "Tessa",
+   "text": "can you repeat that please",
+   "expected": null,
+   "sha256": "f63bfc59fdee7ada8a7a84d8006d0ae2ede66e771a42722e0532530775fde808"
+  },
+  {
+   "file": "speech/tessa__we_will_take_a_photo_later.wav",
+   "voice": "Tessa",
+   "text": "we will take a photo later",
+   "expected": null,
+   "sha256": "8fd74383d89d31e5b1336b9cadb8513d08ac73b90f1f94e490e987045d5147b7"
+  },
+  {
+   "file": "speech/tessa__go_back_to_the_workshop_after_lunch.wav",
+   "voice": "Tessa",
+   "text": "go back to the workshop after lunch",
+   "expected": null,
+   "sha256": "d54452c7b763b1423e6144fd1e01ec10cfd96b7b9aa47fb116c75df54592f1b9"
+  },
+  {
+   "file": "speech/tessa__the_filter_is_clean.wav",
+   "voice": "Tessa",
+   "text": "the filter is clean",
+   "expected": null,
+   "sha256": "56b8e6804d0e7df22879c4a182367469bbe27894b1b437e4f8e0497104616a9e"
+  },
+  {
+   "file": "speech/tessa__turn_the_validation_off_later.wav",
+   "voice": "Tessa",
+   "text": "turn the validation off later",
+   "expected": null,
+   "sha256": "e8b20c5a985ffd7e6d993e7ccbcdceb3789bbc9d84d07678d4a773fe9cb49f43"
+  },
+  {
+   "file": "speech/tessa__next_week_we_change_the_brushes.wav",
+   "voice": "Tessa",
+   "text": "next week we change the brushes",
+   "expected": null,
+   "sha256": "ace608649f0ed2a02618c9a2ea69d2db6b222263cda16efa301a30a272f489ec"
+  },
+  {
+   "file": "speech/tessa__check_the_pantograph_brushes.wav",
+   "voice": "Tessa",
+   "text": "check the pantograph brushes",
+   "expected": null,
+   "sha256": "48d3c9b2078f0351baf97c39f571c13653abff0df61010492e80aa6f30104c81"
+  },
+  {
+   "file": "speech/tessa__the_ground_connector_looks_fine.wav",
+   "voice": "Tessa",
+   "text": "the ground connector looks fine",
+   "expected": null,
+   "sha256": "28a0ca83204ff447dd258de3d4b2a9c2bae277657be6e9dba1af8e37a099173f"
+  },
+  {
+   "file": "speech/tessa__step_on_the_ladder_carefully.wav",
+   "voice": "Tessa",
+   "text": "step on the ladder carefully",
+   "expected": null,
+   "sha256": "340056d46173468e53efbe89442f566704cadaabcd997e13bab264077cb3202f"
+  },
+  {
+   "file": "speech/tessa__is_the_power_off.wav",
+   "voice": "Tessa",
+   "text": "is the power off",
+   "expected": null,
+   "sha256": "29330fee23e361111a6c7f525dd0d509d3786f4d288a1720efb2cccb7f01620b"
+  },
+  {
+   "file": "speech/tessa__the_previous_inspection_was_yesterday.wav",
+   "voice": "Tessa",
+   "text": "the previous inspection was yesterday",
+   "expected": null,
+   "sha256": "72338b41da3fcfacd7f1379ce87a41c192f420bab113b468acd594c2d95e8b6e"
+  },
+  {
+   "file": "speech/tessa__hello_how_are_you.wav",
+   "voice": "Tessa",
+   "text": "hello how are you",
+   "expected": null,
+   "sha256": "8979545b34dfaf736596e836323f1e4cc3a375a1249114bdfaa5cfead20b483d"
+  },
+  {
+   "file": "speech/tessa__I_think_it_is_on_the_left.wav",
+   "voice": "Tessa",
+   "text": "I think it is on the left",
+   "expected": null,
+   "sha256": "4da079bff616d3728ad1a5be25ced66ffa9f857c659b13ffef0c143f19793d13"
+  },
+  {
+   "file": "speech/tessa__nest.wav",
+   "voice": "Tessa",
+   "text": "nest",
+   "expected": null,
+   "sha256": "1fd39e079044ce4b33f7bcd9898b1e557117c248ee8e33d2ee43936181b7a6fc"
+  },
+  {
+   "file": "speech/tessa__repair.wav",
+   "voice": "Tessa",
+   "text": "repair",
+   "expected": null,
+   "sha256": "9fb760f6df5ed9b63e38bf4d5df089e6371c49afa41dc45083c790a6b885b059"
+  },
+  {
+   "file": "speech/tessa__photo.wav",
+   "voice": "Tessa",
+   "text": "photo",
+   "expected": null,
+   "sha256": "92801e8c3466a472c3ae8b5597e72fe30ddaabdbf3794a9e44586b60e28bb93d"
+  }
+ ],
+ "source": "Speech cut from the clean files of voice_benchmark_results/20261116_poco (macOS say + afconvert); noise is mixed on the phone",
+ "detection": {
+  "model": "yolo26n_int8_mixed",
+  "warmup_s": 10,
+  "blocks": [
+   {
+    "voice": false
+   },
+   {
+    "voice": true
+   },
+   {
+    "voice": true
+   },
+   {
+    "voice": false
+   }
+  ],
+  "block_s": 30
+ }
+}

@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">YoloMini Research</string>
+    <string name="model_selector">Model (CPU)</string>
+    <string name="model_yolo">YOLO INT8</string>
+    <string name="model_mobilenet">MobileNet</string>
+    <string name="model_yolo26">YOLO26n FP32</string>
+    <string name="model_yolo11">YOLO11n FP32</string>
+    <string name="model_yolo26_mixed">YOLO26n INT8 mixed</string>
+    <string name="model_loading">Loading %1$s…</string>
+    <string name="model_ready">Model: %1$s\nWaiting for camera frames…</string>
+    <string name="model_error">Could not load %1$s. Choose another model or retry.</string>
+    <string name="detection_error">Frame processing failed. Switch models to retry.</string>
+    <string name="telemetry_model">Model: %1$s\nFrame → detections: %2$.1f ms\nSystem: %3$.1f FPS</string>
+    <string name="proof_save_failed">Could not save the evidence photo.</string>
+    <string name="camera_permission_required">Camera permission is required.</string>
+    <string name="settings_description">Detection settings</string>
+</resources>

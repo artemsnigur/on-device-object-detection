@@ -1,0 +1,22 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Not included, see README.md
+/app/src/main/assets/vosk-model-en-us/
+/app/src/main/assets/research/images/
+/app/src/main/assets/research/*.bin
+/app/src/main/assets/voice_benchmark/speech/
+/app/src/androidTest/assets/

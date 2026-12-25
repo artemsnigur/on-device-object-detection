@@ -3,8 +3,8 @@
 Which object detector should an augmented-reality maintenance assistant run on the
 technician's own phone? This repository compares six detectors of railway pantograph parts on
 two Android phones, one of them also with Epson Moverio BT-40 glasses. It covers the whole
-way: training, quantization, the measurement on the phones with its raw data, and the code
-that turns the data into every table below.
+way: training, quantization, the Android app that runs and measures the models, the raw data
+from the phones, and the code that turns the data into every table below.
 
 ![Detection quality against processing time for six models on two phones](docs/figures/speed_quality.png)
 
@@ -77,7 +77,7 @@ results/          tables written by the scripts
 training/         data preparation, training scripts and logs of the three runs
 src/              quantization, evaluation, import of the app's ZIP files, figure
 tests/            tests of the evaluation, quantization and data preparation
-android/          Kotlin parts of the app: benchmark runner, output decoding, voice commands
+android/          the app: live detection, model and voice benchmarks (Kotlin)
 docs/             reports
 ```
 
@@ -88,8 +88,9 @@ small `metadata.json` that was attached to the end of the originals.
 
 ## Credits
 
-- The Android app YoloMini, on which this work builds, and the original YOLO model are by
-  [Louis Treels](https://github.com/louistrls/YOLO-inference-test-app).
+- The app in `android/` is based on YoloMini by
+  [Louis Treels](https://github.com/louistrls/YOLO-inference-test-app), who also trained the original YOLO model.
+  [`android/README.md`](android/README.md) lists who wrote which part.
 - The pantograph detection task and the earlier MobileNet detector come from A. Malta,
   M. Mendes, T. Farinha and A. J. Marques Cardoso, "Augmented reality maintenance assistant
   using MobileNet for object recognition", *Results in Engineering* 30 (2026) 111139,
@@ -104,3 +105,5 @@ small `metadata.json` that was attached to the end of the originals.
 ## License
 
 [MIT](LICENSE) for the code and the measurements, CC BY 4.0 for `data/ground_truth.json`.
+The parts of `android/` that come from YoloMini belong to Louis Treels and are published here with permission;
+the MIT licence does not cover them.
